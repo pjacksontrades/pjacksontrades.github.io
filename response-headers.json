@@ -1,0 +1,1967 @@
+{
+  "/api.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-fetch-api-key-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-fetch-api-key-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-jwt-fetch-api-key-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-jwt-fetch-api-key-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-dev-fetch-api-key-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-dev-fetch-api-key-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-dev-list-users-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-dev-list-users-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-events-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-events-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-events-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-events-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-get-stream-id-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-get-stream-id-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-mark-all-as-read-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-mark-all-as-read-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-mark-stream-as-read-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-mark-stream-as-read-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-mark-topic-as-read-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-mark-topic-as-read-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-attachments-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-attachments-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-attachments-attachment-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-attachments-attachment-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-bot-storage-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-bot-storage-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-bot-storage-put.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-bot-storage-put.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-bot-storage-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-bot-storage-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-drafts-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-drafts-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-drafts-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-drafts-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-drafts-draft-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-drafts-draft-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-drafts-draft-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-drafts-draft-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-navigation-views-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-navigation-views-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-navigation-views-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-navigation-views-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-navigation-views-fragment-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-navigation-views-fragment-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-navigation-views-fragment-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-navigation-views-fragment-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-saved-snippets-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-saved-snippets-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-saved-snippets-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-saved-snippets-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-saved-snippets-saved-snippet-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-saved-snippets-saved-snippet-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-saved-snippets-saved-snippet-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-saved-snippets-saved-snippet-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-reminders-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-reminders-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-reminders-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-reminders-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-reminders-reminder-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-reminders-reminder-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-scheduled-messages-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-scheduled-messages-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-scheduled-messages-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-scheduled-messages-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-scheduled-messages-scheduled-message-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-scheduled-messages-scheduled-message-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-scheduled-messages-scheduled-message-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-scheduled-messages-scheduled-message-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-default-streams-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-default-streams-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-default-streams-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-default-streams-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-history-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-history-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-flags-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-flags-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-flags-narrow-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-flags-narrow-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-render-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-render-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-reactions-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-reactions-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-reactions-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-reactions-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-read-receipts-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-read-receipts-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-matches-narrow-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-matches-narrow-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-report-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-report-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-uploads-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-uploads-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-thumbnail-status-realm-id-str-filename-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-thumbnail-status-realm-id-str-filename-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-uploads-realm-id-str-filename-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-uploads-realm-id-str-filename-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-reactivate-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-reactivate-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-status-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-status-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-status-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-status-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-or-email-presence-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-or-email-presence-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-api-key-regenerate-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-api-key-regenerate-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-alert-words-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-alert-words-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-alert-words-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-alert-words-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-alert-words-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-alert-words-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-presence-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-presence-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-profile-data-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-profile-data-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-profile-data-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-profile-data-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-status-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-status-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-stream-id-topics-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-stream-id-topics-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-subscriptions-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-subscriptions-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-subscriptions-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-subscriptions-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-subscriptions-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-subscriptions-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-subscriptions-muted-topics-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-subscriptions-muted-topics-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-mobile-push-test-notification-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-mobile-push-test-notification-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-mobile-push-e2ee-test-notification-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-mobile-push-e2ee-test-notification-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-mobile-push-register-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-mobile-push-register-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-remotes-push-e2ee-register-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-remotes-push-e2ee-register-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-register-client-device-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-register-client-device-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-remove-client-device-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-remove-client-device-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-topics-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-topics-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-muted-users-muted-user-id-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-muted-users-muted-user-id-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-muted-users-muted-user-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-muted-users-muted-user-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-apns-device-token-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-apns-device-token-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-apns-device-token-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-apns-device-token-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-android-gcm-reg-id-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-android-gcm-reg-id-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-android-gcm-reg-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-android-gcm-reg-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-subscriptions-stream-id-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-subscriptions-stream-id-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-channels-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-channels-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-emoji-emoji-name-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-emoji-emoji-name-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-emoji-emoji-name-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-emoji-emoji-name-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-emoji-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-emoji-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-presence-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-presence-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-domains-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-domains-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-domains-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-domains-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-domains-domain-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-domains-domain-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-domains-domain-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-domains-domain-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-deactivate-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-deactivate-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-profile-fields-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-profile-fields-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-profile-fields-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-profile-fields-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-profile-fields-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-profile-fields-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-profile-fields-field-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-profile-fields-field-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-profile-fields-field-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-profile-fields-field-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-user-settings-defaults-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-user-settings-defaults-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-avatar-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-avatar-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-avatar-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-avatar-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-subscriptions-properties-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-subscriptions-properties-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-me-subscriptions-stream-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-me-subscriptions-stream-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-email-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-email-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-email-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-email-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-users-user-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-users-user-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-linkifiers-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-linkifiers-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-linkifiers-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-linkifiers-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-filters-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-filters-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-filters-filter-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-filters-filter-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-filters-filter-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-filters-filter-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-playgrounds-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-playgrounds-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-playgrounds-playground-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-playgrounds-playground-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-export-realm-export-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-export-realm-export-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-export-realm-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-export-realm-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-export-realm-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-export-realm-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-export-realm-consents-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-export-realm-consents-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-invites-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-invites-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-invites-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-invites-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-invites-multiuse-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-invites-multiuse-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-invites-invite-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-invites-invite-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-invites-multiuse-invite-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-invites-multiuse-invite-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-invites-invite-id-resend-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-invites-invite-id-resend-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-realm-test-welcome-bot-custom-message-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-realm-test-welcome-bot-custom-message-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-register-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-register-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-server-settings-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-server-settings-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-settings-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-settings-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-stream-id-members-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-stream-id-members-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-stream-id-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-stream-id-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-stream-id-delete.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-stream-id-delete.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-stream-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-stream-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-stream-id-email-address-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-stream-id-email-address-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-streams-stream-id-delete-topic-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-streams-stream-id-delete-topic-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-typing-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-typing-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-messages-message-id-typing-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-messages-message-id-typing-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-channels-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-channels-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-members-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-members-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-members-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-members-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-subgroups-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-subgroups-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-subgroups-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-subgroups-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-members-user-id-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-members-user-id-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-deactivate-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-user-groups-user-group-id-deactivate-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-channel-folders-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-channel-folders-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-channel-folders-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-channel-folders-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-channel-folders-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-channel-folders-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-channel-folders-channel-folder-id-patch.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-channel-folders-channel-folder-id-patch.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-bots-bot-id-api-key-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-bots-bot-id-api-key-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-bots-bot-id-api-key-regenerate-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-bots-bot-id-api-key-regenerate-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-real-time-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-real-time-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-rest-error-handling-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-rest-error-handling-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-zulip-outgoing-webhook-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-zulip-outgoing-webhook-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-calls-bigbluebutton-create-get.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-calls-bigbluebutton-create-get.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-calls-nextcloud-talk-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-calls-nextcloud-talk-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-calls-webex-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-calls-webex-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-calls-google-meet-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-calls-google-meet-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/operations/operation-calls-constructorgroups-create-post.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/operations/operation-calls-constructorgroups-create-post.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/ignoredparametersunsupported.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/ignoredparametersunsupported.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/eventidschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/eventidschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/eventtypeschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/eventtypeschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/anchor.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/anchor.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/attachment.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/attachment.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/basicchannel.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/basicchannel.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/basicchannelbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/basicchannelbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/basicbot.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/basicbot.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/basicbotbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/basicbotbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/bot.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/bot.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/botconfiguration.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/botconfiguration.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/webhookconfigoption.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/webhookconfigoption.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/webhookurloption.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/webhookurloption.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefield.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefield.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefieldhintschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefieldhintschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefielddataschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefielddataschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefielddisplayinprofilesummaryschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefielddisplayinprofilesummaryschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefieldrequiredschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefieldrequiredschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefieldeditablebyuserschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefieldeditablebyuserschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/customprofilefielduseforusermatchingschema.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/customprofilefielduseforusermatchingschema.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/onboardingstep.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/onboardingstep.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/realmauthenticationmethod.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/realmauthenticationmethod.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/realmemoji.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/realmemoji.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/realmdomain.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/realmdomain.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/realmplayground.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/realmplayground.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/realmexport.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/realmexport.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/usergroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/usergroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/groupsettingvalue.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/groupsettingvalue.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/groupsettingvalueupdate.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/groupsettingvalueupdate.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invite.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invite.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/inviteexpirationparameter.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/inviteexpirationparameter.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/inviteroleparameter.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/inviteroleparameter.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/subscription.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/subscription.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/defaultchannelgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/defaultchannelgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/emailaddressvisibility.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/emailaddressvisibility.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/emojireaction.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/emojireaction.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/emojibase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/emojibase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/emojireactionevent.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/emojireactionevent.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/messagesevent.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/messagesevent.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/messagesbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/messagesbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/modernpresenceformat.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/modernpresenceformat.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/legacypresenceformat.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/legacypresenceformat.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/userstatus.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/userstatus.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/draft.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/draft.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/navigationview.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/navigationview.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/savedsnippet.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/savedsnippet.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/scheduledmessagebase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/scheduledmessagebase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/scheduledmessage.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/scheduledmessage.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/reminder.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/reminder.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/grouppermissionsetting.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/grouppermissionsetting.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/user.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/user.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/userbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/userbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/profiledata.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/profiledata.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/profiledataupdate.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/profiledataupdate.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/channelfolder.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/channelfolder.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/jsonresponsebase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/jsonresponsebase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/jsonsuccess.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/jsonsuccess.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/jsonsuccessbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/jsonsuccessbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/ignoredparameterssuccess.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/ignoredparameterssuccess.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/ignoredparametersbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/ignoredparametersbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/apikeyresponse.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/apikeyresponse.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/codederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/codederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/codederrorbase.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/codederrorbase.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/badeventqueueiderror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/badeventqueueiderror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invalidmessageerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invalidmessageerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invalidchannelerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invalidchannelerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/nonexistingchannelnameerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/nonexistingchannelnameerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/nonexistingchanneliderror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/nonexistingchanneliderror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invalidapikeyerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invalidapikeyerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invitationfailederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invitationfailederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/missingargumenterror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/missingargumenterror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/incompatibleparameterserror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/incompatibleparameterserror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/usernotauthorizederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/usernotauthorizederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/userdeactivatederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/userdeactivatederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/ratelimitederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/ratelimitederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/realmdeactivatederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/realmdeactivatederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invalidpushdevicetokenerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invalidpushdevicetokenerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/invalidremotepushdevicetokenerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/invalidremotepushdevicetokenerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/noactivepushdeviceerror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/noactivepushdeviceerror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/failedtoconnectbouncererror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/failedtoconnectbouncererror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/internalbouncerservererror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/internalbouncerservererror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/pushnotificationadminactionrequirederror.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/pushnotificationadminactionrequirederror.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/event-types.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/event-types.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/narrow.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/narrow.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/allpublicchannels.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/allpublicchannels.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/requiredcontent.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/requiredcontent.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/optionalcontent.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/optionalcontent.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/historypublictosubscribers.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/historypublictosubscribers.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/principals.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/principals.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/reactiontype.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/reactiontype.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/emojicode.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/emojicode.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/messageretentiondays.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/messageretentiondays.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/defaultpushnotifications.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/defaultpushnotifications.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/topicspolicy.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/topicspolicy.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/sendnewsubscriptionmessages.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/sendnewsubscriptionmessages.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/channelcanaddsubscribersgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/channelcanaddsubscribersgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/canremovesubscribersgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/canremovesubscribersgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/canadministerchannelgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/canadministerchannelgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/candeleteanymessagegroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/candeleteanymessagegroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/candeleteownmessagegroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/candeleteownmessagegroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/canmovemessagesoutofchannelgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/canmovemessagesoutofchannelgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/canmovemessageswithinchannelgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/canmovemessageswithinchannelgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/cansendmessagegroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/cansendmessagegroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/cansubscribegroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/cansubscribegroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/canresolvetopicsgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/canresolvetopicsgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/cancreatetopicgroup.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/cancreatetopicgroup.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/linkifierpattern.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/linkifierpattern.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/linkifierurltemplate.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/linkifierurltemplate.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/folderid.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/folderid.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/subscriptionproperty.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/subscriptionproperty.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/api/models/subscriptionpropertyvalue.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "</api/models/subscriptionpropertyvalue.html>; rel=\"canonical\", </llms.txt>; rel=\"describedby\""
+  },
+  "/documents.json": {
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "/llms.txt": {
+    "Content-Type": "text/plain; charset=utf-8"
+  },
+  "/llms-full.txt": {
+    "Content-Type": "text/plain; charset=utf-8"
+  },
+  "/api.html": {
+    "Link": "</api.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-fetch-api-key-post.html": {
+    "Link": "</api/operations/operation-fetch-api-key-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-jwt-fetch-api-key-post.html": {
+    "Link": "</api/operations/operation-jwt-fetch-api-key-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-dev-fetch-api-key-post.html": {
+    "Link": "</api/operations/operation-dev-fetch-api-key-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-dev-list-users-get.html": {
+    "Link": "</api/operations/operation-dev-list-users-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-events-get.html": {
+    "Link": "</api/operations/operation-events-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-events-delete.html": {
+    "Link": "</api/operations/operation-events-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-get-stream-id-get.html": {
+    "Link": "</api/operations/operation-get-stream-id-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-mark-all-as-read-post.html": {
+    "Link": "</api/operations/operation-mark-all-as-read-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-mark-stream-as-read-post.html": {
+    "Link": "</api/operations/operation-mark-stream-as-read-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-mark-topic-as-read-post.html": {
+    "Link": "</api/operations/operation-mark-topic-as-read-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-attachments-get.html": {
+    "Link": "</api/operations/operation-attachments-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-attachments-attachment-id-delete.html": {
+    "Link": "</api/operations/operation-attachments-attachment-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-bot-storage-get.html": {
+    "Link": "</api/operations/operation-bot-storage-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-bot-storage-put.html": {
+    "Link": "</api/operations/operation-bot-storage-put.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-bot-storage-delete.html": {
+    "Link": "</api/operations/operation-bot-storage-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-drafts-get.html": {
+    "Link": "</api/operations/operation-drafts-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-drafts-post.html": {
+    "Link": "</api/operations/operation-drafts-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-drafts-draft-id-delete.html": {
+    "Link": "</api/operations/operation-drafts-draft-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-drafts-draft-id-patch.html": {
+    "Link": "</api/operations/operation-drafts-draft-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-navigation-views-get.html": {
+    "Link": "</api/operations/operation-navigation-views-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-navigation-views-post.html": {
+    "Link": "</api/operations/operation-navigation-views-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-navigation-views-fragment-delete.html": {
+    "Link": "</api/operations/operation-navigation-views-fragment-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-navigation-views-fragment-patch.html": {
+    "Link": "</api/operations/operation-navigation-views-fragment-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-saved-snippets-get.html": {
+    "Link": "</api/operations/operation-saved-snippets-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-saved-snippets-post.html": {
+    "Link": "</api/operations/operation-saved-snippets-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-saved-snippets-saved-snippet-id-delete.html": {
+    "Link": "</api/operations/operation-saved-snippets-saved-snippet-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-saved-snippets-saved-snippet-id-patch.html": {
+    "Link": "</api/operations/operation-saved-snippets-saved-snippet-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-reminders-get.html": {
+    "Link": "</api/operations/operation-reminders-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-reminders-post.html": {
+    "Link": "</api/operations/operation-reminders-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-reminders-reminder-id-delete.html": {
+    "Link": "</api/operations/operation-reminders-reminder-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-scheduled-messages-get.html": {
+    "Link": "</api/operations/operation-scheduled-messages-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-scheduled-messages-post.html": {
+    "Link": "</api/operations/operation-scheduled-messages-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-scheduled-messages-scheduled-message-id-delete.html": {
+    "Link": "</api/operations/operation-scheduled-messages-scheduled-message-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-scheduled-messages-scheduled-message-id-patch.html": {
+    "Link": "</api/operations/operation-scheduled-messages-scheduled-message-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-default-streams-post.html": {
+    "Link": "</api/operations/operation-default-streams-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-default-streams-delete.html": {
+    "Link": "</api/operations/operation-default-streams-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-get.html": {
+    "Link": "</api/operations/operation-messages-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-post.html": {
+    "Link": "</api/operations/operation-messages-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-history-get.html": {
+    "Link": "</api/operations/operation-messages-message-id-history-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-flags-post.html": {
+    "Link": "</api/operations/operation-messages-flags-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-flags-narrow-post.html": {
+    "Link": "</api/operations/operation-messages-flags-narrow-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-render-post.html": {
+    "Link": "</api/operations/operation-messages-render-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-reactions-post.html": {
+    "Link": "</api/operations/operation-messages-message-id-reactions-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-reactions-delete.html": {
+    "Link": "</api/operations/operation-messages-message-id-reactions-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-read-receipts-get.html": {
+    "Link": "</api/operations/operation-messages-message-id-read-receipts-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-matches-narrow-get.html": {
+    "Link": "</api/operations/operation-messages-matches-narrow-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-get.html": {
+    "Link": "</api/operations/operation-messages-message-id-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-delete.html": {
+    "Link": "</api/operations/operation-messages-message-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-patch.html": {
+    "Link": "</api/operations/operation-messages-message-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-report-post.html": {
+    "Link": "</api/operations/operation-messages-message-id-report-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-uploads-post.html": {
+    "Link": "</api/operations/operation-user-uploads-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-thumbnail-status-realm-id-str-filename-get.html": {
+    "Link": "</api/operations/operation-thumbnail-status-realm-id-str-filename-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-uploads-realm-id-str-filename-get.html": {
+    "Link": "</api/operations/operation-user-uploads-realm-id-str-filename-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-get.html": {
+    "Link": "</api/operations/operation-users-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-post.html": {
+    "Link": "</api/operations/operation-users-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-reactivate-post.html": {
+    "Link": "</api/operations/operation-users-user-id-reactivate-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-status-get.html": {
+    "Link": "</api/operations/operation-users-user-id-status-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-status-post.html": {
+    "Link": "</api/operations/operation-users-user-id-status-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-or-email-presence-get.html": {
+    "Link": "</api/operations/operation-users-user-id-or-email-presence-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-get.html": {
+    "Link": "</api/operations/operation-users-me-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-delete.html": {
+    "Link": "</api/operations/operation-users-me-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-api-key-regenerate-post.html": {
+    "Link": "</api/operations/operation-users-me-api-key-regenerate-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-alert-words-get.html": {
+    "Link": "</api/operations/operation-users-me-alert-words-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-alert-words-post.html": {
+    "Link": "</api/operations/operation-users-me-alert-words-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-alert-words-delete.html": {
+    "Link": "</api/operations/operation-users-me-alert-words-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-presence-post.html": {
+    "Link": "</api/operations/operation-users-me-presence-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-profile-data-delete.html": {
+    "Link": "</api/operations/operation-users-me-profile-data-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-profile-data-patch.html": {
+    "Link": "</api/operations/operation-users-me-profile-data-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-status-post.html": {
+    "Link": "</api/operations/operation-users-me-status-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-stream-id-topics-get.html": {
+    "Link": "</api/operations/operation-users-me-stream-id-topics-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-subscriptions-get.html": {
+    "Link": "</api/operations/operation-users-me-subscriptions-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-subscriptions-post.html": {
+    "Link": "</api/operations/operation-users-me-subscriptions-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-subscriptions-delete.html": {
+    "Link": "</api/operations/operation-users-me-subscriptions-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-subscriptions-muted-topics-patch.html": {
+    "Link": "</api/operations/operation-users-me-subscriptions-muted-topics-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-mobile-push-test-notification-post.html": {
+    "Link": "</api/operations/operation-mobile-push-test-notification-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-mobile-push-e2ee-test-notification-post.html": {
+    "Link": "</api/operations/operation-mobile-push-e2ee-test-notification-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-mobile-push-register-post.html": {
+    "Link": "</api/operations/operation-mobile-push-register-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-remotes-push-e2ee-register-post.html": {
+    "Link": "</api/operations/operation-remotes-push-e2ee-register-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-register-client-device-post.html": {
+    "Link": "</api/operations/operation-register-client-device-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-remove-client-device-post.html": {
+    "Link": "</api/operations/operation-remove-client-device-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-topics-post.html": {
+    "Link": "</api/operations/operation-user-topics-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-muted-users-muted-user-id-post.html": {
+    "Link": "</api/operations/operation-users-me-muted-users-muted-user-id-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-muted-users-muted-user-id-delete.html": {
+    "Link": "</api/operations/operation-users-me-muted-users-muted-user-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-apns-device-token-post.html": {
+    "Link": "</api/operations/operation-users-me-apns-device-token-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-apns-device-token-delete.html": {
+    "Link": "</api/operations/operation-users-me-apns-device-token-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-android-gcm-reg-id-post.html": {
+    "Link": "</api/operations/operation-users-me-android-gcm-reg-id-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-android-gcm-reg-id-delete.html": {
+    "Link": "</api/operations/operation-users-me-android-gcm-reg-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-subscriptions-stream-id-get.html": {
+    "Link": "</api/operations/operation-users-user-id-subscriptions-stream-id-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-channels-get.html": {
+    "Link": "</api/operations/operation-users-user-id-channels-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-emoji-emoji-name-post.html": {
+    "Link": "</api/operations/operation-realm-emoji-emoji-name-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-emoji-emoji-name-delete.html": {
+    "Link": "</api/operations/operation-realm-emoji-emoji-name-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-emoji-get.html": {
+    "Link": "</api/operations/operation-realm-emoji-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-presence-get.html": {
+    "Link": "</api/operations/operation-realm-presence-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-domains-get.html": {
+    "Link": "</api/operations/operation-realm-domains-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-domains-post.html": {
+    "Link": "</api/operations/operation-realm-domains-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-domains-domain-delete.html": {
+    "Link": "</api/operations/operation-realm-domains-domain-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-domains-domain-patch.html": {
+    "Link": "</api/operations/operation-realm-domains-domain-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-deactivate-post.html": {
+    "Link": "</api/operations/operation-realm-deactivate-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-profile-fields-get.html": {
+    "Link": "</api/operations/operation-realm-profile-fields-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-profile-fields-post.html": {
+    "Link": "</api/operations/operation-realm-profile-fields-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-profile-fields-patch.html": {
+    "Link": "</api/operations/operation-realm-profile-fields-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-profile-fields-field-id-delete.html": {
+    "Link": "</api/operations/operation-realm-profile-fields-field-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-profile-fields-field-id-patch.html": {
+    "Link": "</api/operations/operation-realm-profile-fields-field-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-user-settings-defaults-patch.html": {
+    "Link": "</api/operations/operation-realm-user-settings-defaults-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-avatar-post.html": {
+    "Link": "</api/operations/operation-users-me-avatar-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-avatar-delete.html": {
+    "Link": "</api/operations/operation-users-me-avatar-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-subscriptions-properties-post.html": {
+    "Link": "</api/operations/operation-users-me-subscriptions-properties-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-me-subscriptions-stream-id-patch.html": {
+    "Link": "</api/operations/operation-users-me-subscriptions-stream-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-email-get.html": {
+    "Link": "</api/operations/operation-users-email-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-email-patch.html": {
+    "Link": "</api/operations/operation-users-email-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-get.html": {
+    "Link": "</api/operations/operation-users-user-id-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-delete.html": {
+    "Link": "</api/operations/operation-users-user-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-users-user-id-patch.html": {
+    "Link": "</api/operations/operation-users-user-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-linkifiers-get.html": {
+    "Link": "</api/operations/operation-realm-linkifiers-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-linkifiers-patch.html": {
+    "Link": "</api/operations/operation-realm-linkifiers-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-filters-post.html": {
+    "Link": "</api/operations/operation-realm-filters-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-filters-filter-id-delete.html": {
+    "Link": "</api/operations/operation-realm-filters-filter-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-filters-filter-id-patch.html": {
+    "Link": "</api/operations/operation-realm-filters-filter-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-playgrounds-post.html": {
+    "Link": "</api/operations/operation-realm-playgrounds-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-playgrounds-playground-id-delete.html": {
+    "Link": "</api/operations/operation-realm-playgrounds-playground-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-export-realm-export-id-delete.html": {
+    "Link": "</api/operations/operation-export-realm-export-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-export-realm-get.html": {
+    "Link": "</api/operations/operation-export-realm-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-export-realm-post.html": {
+    "Link": "</api/operations/operation-export-realm-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-export-realm-consents-get.html": {
+    "Link": "</api/operations/operation-export-realm-consents-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-invites-get.html": {
+    "Link": "</api/operations/operation-invites-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-invites-post.html": {
+    "Link": "</api/operations/operation-invites-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-invites-multiuse-post.html": {
+    "Link": "</api/operations/operation-invites-multiuse-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-invites-invite-id-delete.html": {
+    "Link": "</api/operations/operation-invites-invite-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-invites-multiuse-invite-id-delete.html": {
+    "Link": "</api/operations/operation-invites-multiuse-invite-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-invites-invite-id-resend-post.html": {
+    "Link": "</api/operations/operation-invites-invite-id-resend-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-realm-test-welcome-bot-custom-message-post.html": {
+    "Link": "</api/operations/operation-realm-test-welcome-bot-custom-message-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-register-post.html": {
+    "Link": "</api/operations/operation-register-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-server-settings-get.html": {
+    "Link": "</api/operations/operation-server-settings-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-settings-patch.html": {
+    "Link": "</api/operations/operation-settings-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-stream-id-members-get.html": {
+    "Link": "</api/operations/operation-streams-stream-id-members-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-get.html": {
+    "Link": "</api/operations/operation-streams-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-stream-id-get.html": {
+    "Link": "</api/operations/operation-streams-stream-id-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-stream-id-delete.html": {
+    "Link": "</api/operations/operation-streams-stream-id-delete.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-stream-id-patch.html": {
+    "Link": "</api/operations/operation-streams-stream-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-stream-id-email-address-get.html": {
+    "Link": "</api/operations/operation-streams-stream-id-email-address-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-streams-stream-id-delete-topic-post.html": {
+    "Link": "</api/operations/operation-streams-stream-id-delete-topic-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-typing-post.html": {
+    "Link": "</api/operations/operation-typing-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-messages-message-id-typing-post.html": {
+    "Link": "</api/operations/operation-messages-message-id-typing-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-channels-create-post.html": {
+    "Link": "</api/operations/operation-channels-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-create-post.html": {
+    "Link": "</api/operations/operation-user-groups-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-members-get.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-members-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-members-post.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-members-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-patch.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-get.html": {
+    "Link": "</api/operations/operation-user-groups-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-subgroups-get.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-subgroups-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-subgroups-post.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-subgroups-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-members-user-id-get.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-members-user-id-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-user-groups-user-group-id-deactivate-post.html": {
+    "Link": "</api/operations/operation-user-groups-user-group-id-deactivate-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-channel-folders-create-post.html": {
+    "Link": "</api/operations/operation-channel-folders-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-channel-folders-get.html": {
+    "Link": "</api/operations/operation-channel-folders-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-channel-folders-patch.html": {
+    "Link": "</api/operations/operation-channel-folders-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-channel-folders-channel-folder-id-patch.html": {
+    "Link": "</api/operations/operation-channel-folders-channel-folder-id-patch.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-bots-bot-id-api-key-get.html": {
+    "Link": "</api/operations/operation-bots-bot-id-api-key-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-bots-bot-id-api-key-regenerate-post.html": {
+    "Link": "</api/operations/operation-bots-bot-id-api-key-regenerate-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-real-time-post.html": {
+    "Link": "</api/operations/operation-real-time-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-rest-error-handling-post.html": {
+    "Link": "</api/operations/operation-rest-error-handling-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-zulip-outgoing-webhook-post.html": {
+    "Link": "</api/operations/operation-zulip-outgoing-webhook-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-calls-bigbluebutton-create-get.html": {
+    "Link": "</api/operations/operation-calls-bigbluebutton-create-get.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-calls-nextcloud-talk-create-post.html": {
+    "Link": "</api/operations/operation-calls-nextcloud-talk-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-calls-webex-create-post.html": {
+    "Link": "</api/operations/operation-calls-webex-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-calls-google-meet-create-post.html": {
+    "Link": "</api/operations/operation-calls-google-meet-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/operations/operation-calls-constructorgroups-create-post.html": {
+    "Link": "</api/operations/operation-calls-constructorgroups-create-post.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/ignoredparametersunsupported.html": {
+    "Link": "</api/models/ignoredparametersunsupported.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/eventidschema.html": {
+    "Link": "</api/models/eventidschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/eventtypeschema.html": {
+    "Link": "</api/models/eventtypeschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/anchor.html": {
+    "Link": "</api/models/anchor.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/attachment.html": {
+    "Link": "</api/models/attachment.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/basicchannel.html": {
+    "Link": "</api/models/basicchannel.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/basicchannelbase.html": {
+    "Link": "</api/models/basicchannelbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/basicbot.html": {
+    "Link": "</api/models/basicbot.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/basicbotbase.html": {
+    "Link": "</api/models/basicbotbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/bot.html": {
+    "Link": "</api/models/bot.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/botconfiguration.html": {
+    "Link": "</api/models/botconfiguration.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/webhookconfigoption.html": {
+    "Link": "</api/models/webhookconfigoption.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/webhookurloption.html": {
+    "Link": "</api/models/webhookurloption.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefield.html": {
+    "Link": "</api/models/customprofilefield.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefieldhintschema.html": {
+    "Link": "</api/models/customprofilefieldhintschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefielddataschema.html": {
+    "Link": "</api/models/customprofilefielddataschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefielddisplayinprofilesummaryschema.html": {
+    "Link": "</api/models/customprofilefielddisplayinprofilesummaryschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefieldrequiredschema.html": {
+    "Link": "</api/models/customprofilefieldrequiredschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefieldeditablebyuserschema.html": {
+    "Link": "</api/models/customprofilefieldeditablebyuserschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/customprofilefielduseforusermatchingschema.html": {
+    "Link": "</api/models/customprofilefielduseforusermatchingschema.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/onboardingstep.html": {
+    "Link": "</api/models/onboardingstep.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/realmauthenticationmethod.html": {
+    "Link": "</api/models/realmauthenticationmethod.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/realmemoji.html": {
+    "Link": "</api/models/realmemoji.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/realmdomain.html": {
+    "Link": "</api/models/realmdomain.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/realmplayground.html": {
+    "Link": "</api/models/realmplayground.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/realmexport.html": {
+    "Link": "</api/models/realmexport.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/usergroup.html": {
+    "Link": "</api/models/usergroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/groupsettingvalue.html": {
+    "Link": "</api/models/groupsettingvalue.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/groupsettingvalueupdate.html": {
+    "Link": "</api/models/groupsettingvalueupdate.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invite.html": {
+    "Link": "</api/models/invite.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/inviteexpirationparameter.html": {
+    "Link": "</api/models/inviteexpirationparameter.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/inviteroleparameter.html": {
+    "Link": "</api/models/inviteroleparameter.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/subscription.html": {
+    "Link": "</api/models/subscription.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/defaultchannelgroup.html": {
+    "Link": "</api/models/defaultchannelgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/emailaddressvisibility.html": {
+    "Link": "</api/models/emailaddressvisibility.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/emojireaction.html": {
+    "Link": "</api/models/emojireaction.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/emojibase.html": {
+    "Link": "</api/models/emojibase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/emojireactionevent.html": {
+    "Link": "</api/models/emojireactionevent.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/messagesevent.html": {
+    "Link": "</api/models/messagesevent.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/messagesbase.html": {
+    "Link": "</api/models/messagesbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/modernpresenceformat.html": {
+    "Link": "</api/models/modernpresenceformat.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/legacypresenceformat.html": {
+    "Link": "</api/models/legacypresenceformat.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/userstatus.html": {
+    "Link": "</api/models/userstatus.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/draft.html": {
+    "Link": "</api/models/draft.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/navigationview.html": {
+    "Link": "</api/models/navigationview.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/savedsnippet.html": {
+    "Link": "</api/models/savedsnippet.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/scheduledmessagebase.html": {
+    "Link": "</api/models/scheduledmessagebase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/scheduledmessage.html": {
+    "Link": "</api/models/scheduledmessage.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/reminder.html": {
+    "Link": "</api/models/reminder.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/grouppermissionsetting.html": {
+    "Link": "</api/models/grouppermissionsetting.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/user.html": {
+    "Link": "</api/models/user.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/userbase.html": {
+    "Link": "</api/models/userbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/profiledata.html": {
+    "Link": "</api/models/profiledata.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/profiledataupdate.html": {
+    "Link": "</api/models/profiledataupdate.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/channelfolder.html": {
+    "Link": "</api/models/channelfolder.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/jsonresponsebase.html": {
+    "Link": "</api/models/jsonresponsebase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/jsonsuccess.html": {
+    "Link": "</api/models/jsonsuccess.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/jsonsuccessbase.html": {
+    "Link": "</api/models/jsonsuccessbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/ignoredparameterssuccess.html": {
+    "Link": "</api/models/ignoredparameterssuccess.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/ignoredparametersbase.html": {
+    "Link": "</api/models/ignoredparametersbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/apikeyresponse.html": {
+    "Link": "</api/models/apikeyresponse.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/codederror.html": {
+    "Link": "</api/models/codederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/codederrorbase.html": {
+    "Link": "</api/models/codederrorbase.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/badeventqueueiderror.html": {
+    "Link": "</api/models/badeventqueueiderror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invalidmessageerror.html": {
+    "Link": "</api/models/invalidmessageerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invalidchannelerror.html": {
+    "Link": "</api/models/invalidchannelerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/nonexistingchannelnameerror.html": {
+    "Link": "</api/models/nonexistingchannelnameerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/nonexistingchanneliderror.html": {
+    "Link": "</api/models/nonexistingchanneliderror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invalidapikeyerror.html": {
+    "Link": "</api/models/invalidapikeyerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invitationfailederror.html": {
+    "Link": "</api/models/invitationfailederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/missingargumenterror.html": {
+    "Link": "</api/models/missingargumenterror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/incompatibleparameterserror.html": {
+    "Link": "</api/models/incompatibleparameterserror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/usernotauthorizederror.html": {
+    "Link": "</api/models/usernotauthorizederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/userdeactivatederror.html": {
+    "Link": "</api/models/userdeactivatederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/ratelimitederror.html": {
+    "Link": "</api/models/ratelimitederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/realmdeactivatederror.html": {
+    "Link": "</api/models/realmdeactivatederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invalidpushdevicetokenerror.html": {
+    "Link": "</api/models/invalidpushdevicetokenerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/invalidremotepushdevicetokenerror.html": {
+    "Link": "</api/models/invalidremotepushdevicetokenerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/noactivepushdeviceerror.html": {
+    "Link": "</api/models/noactivepushdeviceerror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/failedtoconnectbouncererror.html": {
+    "Link": "</api/models/failedtoconnectbouncererror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/internalbouncerservererror.html": {
+    "Link": "</api/models/internalbouncerservererror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/pushnotificationadminactionrequirederror.html": {
+    "Link": "</api/models/pushnotificationadminactionrequirederror.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/event-types.html": {
+    "Link": "</api/models/event-types.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/narrow.html": {
+    "Link": "</api/models/narrow.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/allpublicchannels.html": {
+    "Link": "</api/models/allpublicchannels.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/requiredcontent.html": {
+    "Link": "</api/models/requiredcontent.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/optionalcontent.html": {
+    "Link": "</api/models/optionalcontent.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/historypublictosubscribers.html": {
+    "Link": "</api/models/historypublictosubscribers.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/principals.html": {
+    "Link": "</api/models/principals.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/reactiontype.html": {
+    "Link": "</api/models/reactiontype.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/emojicode.html": {
+    "Link": "</api/models/emojicode.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/messageretentiondays.html": {
+    "Link": "</api/models/messageretentiondays.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/defaultpushnotifications.html": {
+    "Link": "</api/models/defaultpushnotifications.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/topicspolicy.html": {
+    "Link": "</api/models/topicspolicy.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/sendnewsubscriptionmessages.html": {
+    "Link": "</api/models/sendnewsubscriptionmessages.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/channelcanaddsubscribersgroup.html": {
+    "Link": "</api/models/channelcanaddsubscribersgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/canremovesubscribersgroup.html": {
+    "Link": "</api/models/canremovesubscribersgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/canadministerchannelgroup.html": {
+    "Link": "</api/models/canadministerchannelgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/candeleteanymessagegroup.html": {
+    "Link": "</api/models/candeleteanymessagegroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/candeleteownmessagegroup.html": {
+    "Link": "</api/models/candeleteownmessagegroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/canmovemessagesoutofchannelgroup.html": {
+    "Link": "</api/models/canmovemessagesoutofchannelgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/canmovemessageswithinchannelgroup.html": {
+    "Link": "</api/models/canmovemessageswithinchannelgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/cansendmessagegroup.html": {
+    "Link": "</api/models/cansendmessagegroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/cansubscribegroup.html": {
+    "Link": "</api/models/cansubscribegroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/canresolvetopicsgroup.html": {
+    "Link": "</api/models/canresolvetopicsgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/cancreatetopicgroup.html": {
+    "Link": "</api/models/cancreatetopicgroup.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/linkifierpattern.html": {
+    "Link": "</api/models/linkifierpattern.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/linkifierurltemplate.html": {
+    "Link": "</api/models/linkifierurltemplate.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/folderid.html": {
+    "Link": "</api/models/folderid.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/subscriptionproperty.html": {
+    "Link": "</api/models/subscriptionproperty.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/api/models/subscriptionpropertyvalue.html": {
+    "Link": "</api/models/subscriptionpropertyvalue.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/404.html": {
+    "Link": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  }
+}

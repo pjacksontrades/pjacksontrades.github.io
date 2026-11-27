@@ -1,0 +1,283 @@
+# Zulip REST API
+
+## API Reference
+
+- [Zulip REST API](/api.md): Powerful open source group chat
+- [Fetch an API key (production)](/api/operations/operation-fetch-api-key-post.md): This API endpoint is used by clients such as the Zulip mobile and terminal apps to implement password-based authentication. Given the user's Zulip login credentials, it returns a Zulip API key that the client can use to make requests as the user.
+- [Fetch an API key (JWT)](/api/operations/operation-jwt-fetch-api-key-post.md): This API endpoint is used by clients to implement JSON Web Token (JWT) authentication. Given a JWT identifying a Zulip user, it returns a Zulip API key that the client can use to make requests as the user.
+- [Fetch an API key (development only)](/api/operations/operation-dev-fetch-api-key-post.md): For easy testing of mobile apps and other clients and against Zulip development servers, we support fetching a Zulip API key for any user on the development server without authentication (so that they can implement analogues of the one-click login process available for Zulip development servers on the web).
+- [List users (development only)](/api/operations/operation-dev-list-users-get.md): Get a list of all, non-bot users in a Zulip development server. This endpoint is used by mobile developers to fetch users for the development login flow.
+- [Get events from an event queue](/api/operations/operation-events-get.md): This endpoint allows you to receive new events from a registered event queue.
+- [Delete an event queue](/api/operations/operation-events-delete.md): Delete a previously registered queue.
+- [Get channel ID](/api/operations/operation-get-stream-id-get.md): Get the unique ID of a given channel.
+- [Mark all messages as read](/api/operations/operation-mark-all-as-read-post.md): Marks all of the current user's unread messages as read.
+- [Mark messages in a channel as read](/api/operations/operation-mark-stream-as-read-post.md): Mark all the unread messages in a channel as read.
+- [Mark messages in a topic as read](/api/operations/operation-mark-topic-as-read-post.md): Mark all the unread messages in a topic as read.
+- [Get attachments](/api/operations/operation-attachments-get.md): Fetch metadata on files uploaded by the requesting user.
+- [Delete an attachment](/api/operations/operation-attachments-attachment-id-delete.md): Delete an uploaded file given its attachment ID.
+- [Get a bot's stored data](/api/operations/operation-bot-storage-get.md): !!! warn ""
+- [Update a bot's stored data](/api/operations/operation-bot-storage-put.md): !!! warn ""
+- [Remove a bot's stored data](/api/operations/operation-bot-storage-delete.md): !!! warn ""
+- [Get drafts](/api/operations/operation-drafts-get.md): Fetch all drafts for the current user.
+- [Create drafts](/api/operations/operation-drafts-post.md): Create one or more drafts on the server. These drafts will be automatically synchronized to other clients via drafts events.
+- [Delete a draft](/api/operations/operation-drafts-draft-id-delete.md): Delete a single draft from the server. The deletion will be automatically synchronized to other clients via a drafts event.
+- [Edit a draft](/api/operations/operation-drafts-draft-id-patch.md): Edit a draft on the server. The edit will be automatically synchronized to other clients via drafts events.
+- [Get all navigation views](/api/operations/operation-navigation-views-get.md): Fetch all configured custom navigation views for the current user.
+- [Add a navigation view](/api/operations/operation-navigation-views-post.md): Adds a new custom left sidebar navigation view configuration for the current user.
+- [Remove a navigation view](/api/operations/operation-navigation-views-fragment-delete.md): Remove a navigation view.
+- [Update the navigation view](/api/operations/operation-navigation-views-fragment-patch.md): Update the details of an existing configured navigation view, such as its name or whether it's pinned.
+- [Get all saved snippets](/api/operations/operation-saved-snippets-get.md): Fetch all the saved snippets for the current user.
+- [Create a saved snippet](/api/operations/operation-saved-snippets-post.md): Create a new saved snippet for the current user.
+- [Delete a saved snippet](/api/operations/operation-saved-snippets-saved-snippet-id-delete.md): Delete a saved snippet.
+- [Edit a saved snippet](/api/operations/operation-saved-snippets-saved-snippet-id-patch.md): Edit a saved snippet for the current user.
+- [Get reminders](/api/operations/operation-reminders-get.md): Fetch all reminders for the current user.
+- [Create a message reminder](/api/operations/operation-reminders-post.md): Schedule a reminder to be sent to the current user at the specified time. The reminder will link the relevant message.
+- [Delete a reminder](/api/operations/operation-reminders-reminder-id-delete.md): Delete, and therefore cancel sending, a previously scheduled reminder.
+- [Get scheduled messages](/api/operations/operation-scheduled-messages-get.md): Fetch all scheduled messages for the current user.
+- [Create a scheduled message](/api/operations/operation-scheduled-messages-post.md): Create a new scheduled message.
+- [Delete a scheduled message](/api/operations/operation-scheduled-messages-scheduled-message-id-delete.md): Delete, and therefore cancel sending, a previously scheduled message.
+- [Edit a scheduled message](/api/operations/operation-scheduled-messages-scheduled-message-id-patch.md): Edit an existing scheduled message.
+- [Add a default channel](/api/operations/operation-default-streams-post.md): Add a channel to the set of default channels for new users joining the organization.
+- [Remove a default channel](/api/operations/operation-default-streams-delete.md): Remove a channel from the set of default channels for new users joining the organization.
+- [Get messages](/api/operations/operation-messages-get.md): This endpoint is the primary way to fetch messages. It is used by all official Zulip clients (e.g. the web, desktop, mobile, and terminal clients) as well as many bots, API clients, backup scripts, etc.
+- [Send a message](/api/operations/operation-messages-post.md): Send a channel message or a direct message.
+- [Get a message's edit history](/api/operations/operation-messages-message-id-history-get.md): Fetch the message edit history of a previously edited message.
+- [Update personal message flags](/api/operations/operation-messages-flags-post.md): Add or remove personal message flags like read and starred on a collection of message IDs.
+- [Update personal message flags for narrow](/api/operations/operation-messages-flags-narrow-post.md): Add or remove personal message flags like read and starred on a range of messages within a narrow.
+- [Render a message](/api/operations/operation-messages-render-post.md): Render a message to HTML.
+- [Add an emoji reaction](/api/operations/operation-messages-message-id-reactions-post.md): Add an emoji reaction to a message.
+- [Remove an emoji reaction](/api/operations/operation-messages-message-id-reactions-delete.md): Remove an emoji reaction from a message.
+- [Get a message's read receipts](/api/operations/operation-messages-message-id-read-receipts-get.md): Returns a list containing the IDs for all users who have marked the message as read (and whose privacy settings allow sharing that information).
+- [Check if messages match a narrow](/api/operations/operation-messages-matches-narrow-get.md): Check whether a set of messages match a narrow.
+- [Fetch a single message](/api/operations/operation-messages-message-id-get.md): Given a message ID, return the message object.
+- [Delete a message](/api/operations/operation-messages-message-id-delete.md): Permanently delete a message.
+- [Edit a message](/api/operations/operation-messages-message-id-patch.md): Update the content, topic, or channel of the message with the specified ID.
+- [Report a message](/api/operations/operation-messages-message-id-report-post.md): Sends a notification to the organization's moderation request channel, if it is configured, that reports the targeted message for review and moderation.
+- [Upload a file](/api/operations/operation-user-uploads-post.md): Upload a single file and get the corresponding URL.
+- [Check thumbnail status](/api/operations/operation-thumbnail-status-realm-id-str-filename-get.md): Check whether a thumbnail exists for a specific file uploaded by a user. This endpoint is intended to be polled by clients to determine when thumbnail generation is complete.
+- [Get public temporary URL for an uploaded file](/api/operations/operation-user-uploads-realm-id-str-filename-get.md): Get a temporary URL for access to an uploaded file that doesn't require authentication.
+- [Get users](/api/operations/operation-users-get.md): Retrieve details on users in the organization.
+- [Create a user](/api/operations/operation-users-post.md): Create a new user account via the API.
+- [Reactivate a user](/api/operations/operation-users-user-id-reactivate-post.md): Reactivates a user given their user ID.
+- [Get a user's status](/api/operations/operation-users-user-id-status-get.md): Get the status currently set by a user in the organization.
+- [Update user status](/api/operations/operation-users-user-id-status-post.md): Administrator endpoint for changing the status of another user.
+- [Get a user's presence](/api/operations/operation-users-user-id-or-email-presence-get.md): Get the presence status for a specific user.
+- [Get own user](/api/operations/operation-users-me-get.md): Get basic data about the user/bot that requests this endpoint.
+- [Deactivate own user](/api/operations/operation-users-me-delete.md): Deactivates the current user's account. See also the administrative endpoint for deactivating another user.
+- [Regenerate your API key](/api/operations/operation-users-me-api-key-regenerate-post.md): !!! warn ""
+- [Get all alert words](/api/operations/operation-users-me-alert-words-get.md): Get all of the user's configured alert words.
+- [Add alert words](/api/operations/operation-users-me-alert-words-post.md): Add words (or phrases) to the user's set of configured alert words.
+- [Remove alert words](/api/operations/operation-users-me-alert-words-delete.md): Remove words (or phrases) from the user's set of configured alert words.
+- [Update your presence](/api/operations/operation-users-me-presence-post.md): Update the current user's presence and fetch presence data of other users in the organization.
+- [Remove your profile data](/api/operations/operation-users-me-profile-data-delete.md): Remove the current user's profile data for one or more of the custom profile fields configured in the organization.
+- [Update your profile data](/api/operations/operation-users-me-profile-data-patch.md): Update the current user's profile data for one or more of the custom profile fields configured in the organization.
+- [Update your status](/api/operations/operation-users-me-status-post.md): Change your status.
+- [Get topics in a channel](/api/operations/operation-users-me-stream-id-topics-get.md): Get all topics the user has access to in a specific channel.
+- [Get subscribed channels](/api/operations/operation-users-me-subscriptions-get.md): Get all channels that the user is subscribed to.
+- [Subscribe to a channel](/api/operations/operation-users-me-subscriptions-post.md): Subscribe one or more users to one or more channels.
+- [Unsubscribe from a channel](/api/operations/operation-users-me-subscriptions-delete.md): Unsubscribe yourself or other users from one or more channels.
+- [Topic muting](/api/operations/operation-users-me-subscriptions-muted-topics-patch.md): Mute or unmute a topic within a channel that the current user is subscribed to.
+- [Send a test notification to mobile device(s)](/api/operations/operation-mobile-push-test-notification-post.md): Trigger sending a test push notification to the user's selected mobile device or all of their mobile devices.
+- [Send an E2EE test notification to mobile device(s)](/api/operations/operation-mobile-push-e2ee-test-notification-post.md): Trigger sending an end-to-end encrypted (E2EE) test push notification to the user's selected mobile device or all of their mobile devices.
+- [Register E2EE push device](/api/operations/operation-mobile-push-register-post.md): Register a device to receive end-to-end encrypted mobile push notifications, or update such a registration.
+- [Register E2EE push device to bouncer](/api/operations/operation-remotes-push-e2ee-register-post.md): Register a push device to bouncer to receive end-to-end encrypted mobile push notifications.
+- [Register a logged-in device](/api/operations/operation-register-client-device-post.md): Logged-in mobile devices use this endpoint as an initial step to register themselves, before registering for E2EE push notifications.
+- [Remove a registered device](/api/operations/operation-remove-client-device-post.md): Mobile devices use this endpoint to remove their device record registered using POST /register_client_device when the user logs out.
+- [Update personal preferences for a topic](/api/operations/operation-user-topics-post.md): This endpoint is used to update the personal preferences for a topic, such as the topic's visibility policy, which is used to implement mute a topic and related features.
+- [Mute a user](/api/operations/operation-users-me-muted-users-muted-user-id-post.md): Mute a user from the perspective of the requesting user. Messages sent by muted users will be automatically marked as read and hidden for the user who muted them.
+- [Unmute a user](/api/operations/operation-users-me-muted-users-muted-user-id-delete.md): Unmute a user from the perspective of the requesting user.
+- [Add an APNs device token](/api/operations/operation-users-me-apns-device-token-post.md): This endpoint adds an APNs device token to register for iOS push notifications.
+- [Remove an APNs device token](/api/operations/operation-users-me-apns-device-token-delete.md): This endpoint removes an APNs device token for iOS push notifications.
+- [Add an FCM registration token](/api/operations/operation-users-me-android-gcm-reg-id-post.md): This endpoint adds an FCM registration token for push notifications.
+- [Remove an FCM registration token](/api/operations/operation-users-me-android-gcm-reg-id-delete.md): This endpoint removes an FCM registration token for push notifications.
+- [Get subscription status](/api/operations/operation-users-user-id-subscriptions-stream-id-get.md): Check whether a user is subscribed to a channel.
+- [Get a user's subscribed channels](/api/operations/operation-users-user-id-channels-get.md): Gets the list of channels that the target user is subscribed to.
+- [Upload custom emoji](/api/operations/operation-realm-emoji-emoji-name-post.md): This endpoint is used to upload a custom emoji for use in the user's organization. Access to this endpoint depends on the organization's configuration.
+- [Deactivate custom emoji](/api/operations/operation-realm-emoji-emoji-name-delete.md): Deactivate a custom emoji from the user's organization.
+- [Get all custom emoji](/api/operations/operation-realm-emoji-get.md): Get all the custom emoji in the user's organization.
+- [Get presence of all users](/api/operations/operation-realm-presence-get.md): Get the presence information of all the users in an organization.
+- [Get allowed domains](/api/operations/operation-realm-domains-get.md): Get the set of allowed domains configured in the organization for user account email addresses.
+- [Add an allowed domain](/api/operations/operation-realm-domains-post.md): Add a domain to the set of allowed domains configured in the organization for user account email addresses.
+- [Remove an allowed domain](/api/operations/operation-realm-domains-domain-delete.md): Remove the specified domain from the set of allowed domains configured in the organization for user account email addresses.
+- [Update an allowed domain](/api/operations/operation-realm-domains-domain-patch.md): Update whether subdomains are allowed in user account email addresses for the specified domain.
+- [Deactivate an organization](/api/operations/operation-realm-deactivate-post.md): Deactivate an organization on the Zulip server. Deactivating an organization immediately logs out all of its users and prevents them from logging in again.
+- [Get all custom profile fields](/api/operations/operation-realm-profile-fields-get.md): Get all the custom profile fields configured for the user's organization.
+- [Create a custom profile field](/api/operations/operation-realm-profile-fields-post.md): Create a custom profile field in the user's organization.
+- [Reorder custom profile fields](/api/operations/operation-realm-profile-fields-patch.md): Reorder the custom profile fields in the user's organization.
+- [Delete a custom profile field](/api/operations/operation-realm-profile-fields-field-id-delete.md): Delete a custom profile field in the user's organization.
+- [Update a custom profile field](/api/operations/operation-realm-profile-fields-field-id-patch.md): Update the configuration of a custom profile field in the user's organization.
+- [Update realm-level defaults of user settings](/api/operations/operation-realm-user-settings-defaults-patch.md): Change the default values of settings for new users joining the organization. Essentially all personal preference settings are supported.
+- [Upload your profile picture](/api/operations/operation-users-me-avatar-post.md): Upload a new profile picture for the current user.
+- [Delete your profile picture](/api/operations/operation-users-me-avatar-delete.md): Delete the current user's uploaded profile picture, reverting to the organization's default style for profile pictures.
+- [Bulk update subscription settings](/api/operations/operation-users-me-subscriptions-properties-post.md): Update the current user's personal settings for channels they are subscribed to. These settings include color, muting, pinning and per-channel notification settings.
+- [Update a subscription setting](/api/operations/operation-users-me-subscriptions-stream-id-patch.md): Update the current user's personal settings for a specific channel they are subscribed to. These settings include color, muting, pinning and per-channel notification settings.
+- [Get a user by email](/api/operations/operation-users-email-get.md): Fetch details for a single user in the organization given a Zulip API email address.
+- [Update a user by email](/api/operations/operation-users-email-patch.md): Administrative endpoint to update the details of another user in the organization by their email address. Works the same way as PATCH /users/{user_id} but fetching the target user by their real email address.
+- [Get a user](/api/operations/operation-users-user-id-get.md): Fetch details for a single user in the organization.
+- [Deactivate a user](/api/operations/operation-users-user-id-delete.md): Deactivates a user given their user ID.
+- [Update a user](/api/operations/operation-users-user-id-patch.md): Administrative endpoint to update the details of another user in the organization.
+- [Get linkifiers](/api/operations/operation-realm-linkifiers-get.md): List all of an organization's configured linkifiers, regular expression patterns that are automatically linkified when they appear in messages and topics.
+- [Reorder linkifiers](/api/operations/operation-realm-linkifiers-patch.md): Change the order that the regular expression patterns in the organization's linkifiers are matched in messages and topics. Useful when defining linkifiers with overlapping patterns.
+- [Add a linkifier](/api/operations/operation-realm-filters-post.md): Configure linkifiers, regular expression patterns that are automatically linkified when they appear in messages and topics.
+- [Remove a linkifier](/api/operations/operation-realm-filters-filter-id-delete.md): Remove linkifiers, regular expression patterns that are automatically linkified when they appear in messages and topics.
+- [Update a linkifier](/api/operations/operation-realm-filters-filter-id-patch.md): Update a linkifier, regular expression patterns that are automatically linkified when they appear in messages and topics.
+- [Add a code playground](/api/operations/operation-realm-playgrounds-post.md): Configure code playgrounds for the organization.
+- [Remove a code playground](/api/operations/operation-realm-playgrounds-playground-id-delete.md): Remove a code playground previously configured for an organization.
+- [Delete a data export](/api/operations/operation-export-realm-export-id-delete.md): Delete a completed public or standard data export of the organization.
+- [Get all data exports](/api/operations/operation-export-realm-get.md): Fetch all the public and standard data exports of the organization.
+- [Create a data export](/api/operations/operation-export-realm-post.md): !!! warn ""
+- [Get data export consent state](/api/operations/operation-export-realm-consents-get.md): Fetches which users have consented for their private data to be exported by organization administrators.
+- [Get all invitations](/api/operations/operation-invites-get.md): Fetch all unexpired invitations (i.e. email invitations and reusable invitation links) that can be managed by the user.
+- [Send invitations](/api/operations/operation-invites-post.md): Send invitations to specified email addresses.
+- [Create a reusable invitation link](/api/operations/operation-invites-multiuse-post.md): Create a reusable invitation link which can be used to invite new users to the organization.
+- [Revoke an email invitation](/api/operations/operation-invites-invite-id-delete.md): Revoke an email invitation.
+- [Revoke a reusable invitation link](/api/operations/operation-invites-multiuse-invite-id-delete.md): Revoke a reusable invitation link.
+- [Resend an email invitation](/api/operations/operation-invites-invite-id-resend-post.md): Resend an email invitation.
+- [Test welcome bot custom message](/api/operations/operation-realm-test-welcome-bot-custom-message-post.md): Sends a test Welcome Bot custom message to the acting administrator. This allows administrators to preview how the custom welcome message will appear when received by new users upon joining the organization.
+- [Register an event queue](/api/operations/operation-register-post.md): This powerful endpoint can be used to register a Zulip "event queue" (subscribed to certain types of "events", or updates to the messages and other Zulip data the current user has access to), as well as to fetch the current state of that data.
+- [Get server settings](/api/operations/operation-server-settings-get.md): Fetch global settings for a Zulip server.
+- [Update settings](/api/operations/operation-settings-patch.md): This endpoint is used to edit the current user's settings.
+- [Get channel subscribers](/api/operations/operation-streams-stream-id-members-get.md): Get all users subscribed to a channel.
+- [Get all channels](/api/operations/operation-streams-get.md): Get all channels that the user has access to.
+- [Get a channel by ID](/api/operations/operation-streams-stream-id-get.md): Fetch details for the channel with the ID stream_id.
+- [Archive a channel](/api/operations/operation-streams-stream-id-delete.md): Archive the channel with the ID stream_id.
+- [Update a channel](/api/operations/operation-streams-stream-id-patch.md): Note that an organization administrator's ability to change a private channel's permissions depends on them being subscribed to the channel.
+- [Get channel's email address](/api/operations/operation-streams-stream-id-email-address-get.md): Get email address of a channel.
+- [Delete a topic](/api/operations/operation-streams-stream-id-delete-topic-post.md): Delete all messages in a topic.
+- [Set "typing" status](/api/operations/operation-typing-post.md): Notify other users whether the current user is typing a message.
+- [Set "typing" status for message editing](/api/operations/operation-messages-message-id-typing-post.md): Notify other users whether the current user is editing a message.
+- [Create a channel](/api/operations/operation-channels-create-post.md): Create a new channel, and optionally subscribe users to the newly created channel.
+- [Create a user group](/api/operations/operation-user-groups-create-post.md): Create a new user group.
+- [Get user group members](/api/operations/operation-user-groups-user-group-id-members-get.md): Get the members of a user group.
+- [Update user group members](/api/operations/operation-user-groups-user-group-id-members-post.md): Update the members of a user group. The user IDs must correspond to non-deactivated users.
+- [Update a user group](/api/operations/operation-user-groups-user-group-id-patch.md): Update the name, description or any of the permission settings of a user group.
+- [Get user groups](/api/operations/operation-user-groups-get.md): Fetches all of the user groups in the organization.
+- [Get subgroups of a user group](/api/operations/operation-user-groups-user-group-id-subgroups-get.md): Get the subgroups of a user group.
+- [Update subgroups of a user group](/api/operations/operation-user-groups-user-group-id-subgroups-post.md): Update the subgroups of a user group.
+- [Get user group membership status](/api/operations/operation-user-groups-user-group-id-members-user-id-get.md): Check whether a user is member of user group.
+- [Deactivate a user group](/api/operations/operation-user-groups-user-group-id-deactivate-post.md): Deactivate a user group. Deactivated user groups cannot be used for mentions, permissions, or any other purpose, but can be reactivated or renamed.
+- [Create a channel folder](/api/operations/operation-channel-folders-create-post.md): Create a new channel folder.
+- [Get channel folders](/api/operations/operation-channel-folders-get.md): Fetches all of the channel folders in the organization, sorted by the order field.
+- [Reorder channel folders](/api/operations/operation-channel-folders-patch.md): Reorder the channel folders in the user's organization.
+- [Update a channel folder](/api/operations/operation-channel-folders-channel-folder-id-patch.md): Update the name or description of a channel folder with the specified ID.
+- [Get a bot's API key](/api/operations/operation-bots-bot-id-api-key-get.md): Fetch the API key for a bot user. Only the bot's owner and organization administrators have access to a bot's API key.
+- [Regenerate a bot's API key](/api/operations/operation-bots-bot-id-api-key-regenerate-post.md): Generate a new API key for a bot user. Only the bot's owner and organization administrators have access to a bot's API key.
+- [POST /real-time](/api/operations/operation-real-time-post.md): (Ignored)
+- [Error handling](/api/operations/operation-rest-error-handling-post.md): Common error to many endpoints
+- [Outgoing webhooks](/api/operations/operation-zulip-outgoing-webhook-post.md): Outgoing webhooks allow you to build or set up Zulip integrations which are notified when certain types of messages are sent in Zulip.
+- [Create BigBlueButton video call](/api/operations/operation-calls-bigbluebutton-create-get.md): Create a video call URL for a BigBlueButton video call. Requires BigBlueButton 2.4+ to be configured on the Zulip server.
+- [Create Nextcloud Talk video call](/api/operations/operation-calls-nextcloud-talk-create-post.md): Create a video call URL for a Nextcloud Talk video call. Requires Nextcloud Talk to be configured on the Zulip server.
+- [Create Webex video call](/api/operations/operation-calls-webex-create-post.md): Create a video call URL for a Webex video call.
+- [Create Google Meet video call](/api/operations/operation-calls-google-meet-create-post.md): Create a video call URL for a Google Meet video call.
+- [Create Constructor Groups video call](/api/operations/operation-calls-constructorgroups-create-post.md): Create a video call URL for a Constructor Groups video call. Requires Constructor Groups to be configured on the Zulip server.
+- [IgnoredParametersUnsupported](/api/models/ignoredparametersunsupported.md): An array of any parameters sent in the request that are not supported by the endpoint.
+- [EventIdSchema](/api/models/eventidschema.md): The ID of the event. Events appear in increasing order but may not be consecutive.
+- [EventTypeSchema](/api/models/eventtypeschema.md): The event's type, relevant both for client-side dispatch and server-side filtering by event type in POST /register.
+- [Anchor](/api/models/anchor.md): Anchor
+- [Attachment](/api/models/attachment.md): Dictionary containing details of a file uploaded by a user.
+- [BasicChannel](/api/models/basicchannel.md): BasicChannel
+- [BasicChannelBase](/api/models/basicchannelbase.md): Object containing basic details about the channel.
+- [BasicBot](/api/models/basicbot.md): BasicBot
+- [BasicBotBase](/api/models/basicbotbase.md): Fields: user_id, default_sending_stream, default_events_register_stream, default_all_public_streams and services.
+- [Bot](/api/models/bot.md): Bot
+- [BotConfiguration](/api/models/botconfiguration.md): A dictionary of string key/value pairs, which describe the configuration for the bot. These are usually details like API keys, and are unique to the integration/bot. Can be an empty dictionary.
+- [WebhookConfigOption](/api/models/webhookconfigoption.md): An array of configuration options that can be set when creating a bot user for this incoming webhook integration.
+- [WebhookUrlOption](/api/models/webhookurloption.md): An array of optional URL parameter options for the incoming webhook integration. In the web app, these are used when generating a URL for an integration.
+- [CustomProfileField](/api/models/customprofilefield.md): Dictionary containing the details of a custom profile field configured for this organization.
+- [CustomProfileFieldHintSchema](/api/models/customprofilefieldhintschema.md): The help text to be displayed for the custom profile field in user-facing settings UI for configuring custom profile fields.
+- [CustomProfileFieldDataSchema](/api/models/customprofilefielddataschema.md): Field types 3 (Dropdown) and 7 (External account) support storing additional configuration for the field type in the field_data attribute.
+- [CustomProfileFieldDisplayInProfileSummarySchema](/api/models/customprofilefielddisplayinprofilesummaryschema.md): Whether clients should display this profile field in the summary section of a user's profile (or in a more easily accessible "small profile").
+- [CustomProfileFieldRequiredSchema](/api/models/customprofilefieldrequiredschema.md): Whether an organization administrator has configured this profile field as required.
+- [CustomProfileFieldEditableByUserSchema](/api/models/customprofilefieldeditablebyuserschema.md): Whether regular users can edit this profile field on their own account.
+- [CustomProfileFieldUseForUserMatchingSchema](/api/models/customprofilefielduseforusermatchingschema.md): Whether this custom profile field should be used to match users in typeahead suggestions. Only allowed for Short Text and External Account profile field types.
+- [OnboardingStep](/api/models/onboardingstep.md): Dictionary containing details of a single onboarding step.
+- [RealmAuthenticationMethod](/api/models/realmauthenticationmethod.md): Dictionary describing the properties of an authentication method for the organization - its enabled status and availability for use by the organization.
+- [RealmEmoji](/api/models/realmemoji.md): Object containing details about an emoji. It has the following properties:
+- [RealmDomain](/api/models/realmdomain.md): Fields: domain and allow_subdomains.
+- [RealmPlayground](/api/models/realmplayground.md): Object containing details about a realm playground.
+- [RealmExport](/api/models/realmexport.md): Object containing details about a data export.
+- [UserGroup](/api/models/usergroup.md): Object containing the user group's attributes.
+- [GroupSettingValue](/api/models/groupsettingvalue.md): GroupSettingValue
+- [GroupSettingValueUpdate](/api/models/groupsettingvalueupdate.md): Fields: new and old.
+- [Invite](/api/models/invite.md): A dictionary containing details about an invitation.
+- [InviteExpirationParameter](/api/models/inviteexpirationparameter.md): The number of minutes before the invitation will expire. If null, the invitation will never expire. If unspecified, the server will use a default value (based on the INVITATION_LINK_VALIDITY_MINUTES server setting, which defaults to 14400, i.e. 10 days) for when the invitation will expire.
+- [InviteRoleParameter](/api/models/inviteroleparameter.md): Users can only create invitation links for roles with equal or stricter restrictions as their own. For example, a moderator cannot invite someone to be an owner or administrator, but they can invite them to be a moderator or member.
+- [Subscription](/api/models/subscription.md): Fields: stream_id, name, description, rendered_description, date_created, creator_id and 37 more.
+- [DefaultChannelGroup](/api/models/defaultchannelgroup.md): Dictionary containing details of a default channel group.
+- [EmailAddressVisibility](/api/models/emailaddressvisibility.md): The policy for which other users in this organization can see the user's real email address.
+- [EmojiReaction](/api/models/emojireaction.md): EmojiReaction
+- [EmojiBase](/api/models/emojibase.md): Fields: emoji_name, emoji_code and reaction_type.
+- [EmojiReactionEvent](/api/models/emojireactionevent.md): EmojiReactionEvent
+- [MessagesEvent](/api/models/messagesevent.md): MessagesEvent
+- [MessagesBase](/api/models/messagesbase.md): Object containing details of the message.
+- [ModernPresenceFormat](/api/models/modernpresenceformat.md): {user_id}: Presence data (modern format) for the user with the specified ID.
+- [LegacyPresenceFormat](/api/models/legacypresenceformat.md): {client_name} or "aggregated": Object containing the details of the user's presence.
+- [UserStatus](/api/models/userstatus.md): Fields: away, status_text, emoji_name, emoji_code and reaction_type.
+- [Draft](/api/models/draft.md): A dictionary for representing a message draft.
+- [NavigationView](/api/models/navigationview.md): Represents a user's personal configuration for a specific navigation view (displayed most visibly at the top of the web application's left sidebar).
+- [SavedSnippet](/api/models/savedsnippet.md): Object containing the details of the saved snippet.
+- [ScheduledMessageBase](/api/models/scheduledmessagebase.md): Object containing details of the scheduled message.
+- [ScheduledMessage](/api/models/scheduledmessage.md): ScheduledMessage
+- [Reminder](/api/models/reminder.md): Object containing details of the scheduled message.
+- [GroupPermissionSetting](/api/models/grouppermissionsetting.md): Configuration for a group permission setting specifying the groups to which the setting can be set to and the default values for the setting.
+- [User](/api/models/user.md): User
+- [UserBase](/api/models/userbase.md): A dictionary containing basic data on a given Zulip user.
+- [ProfileData](/api/models/profiledata.md): Only present if is_bot is false; bots can't have custom profile fields.
+- [ProfileDataUpdate](/api/models/profiledataupdate.md): Fields: id and value.
+- [ChannelFolder](/api/models/channelfolder.md): Object containing the channel folder's attributes.
+- [JsonResponseBase](/api/models/jsonresponsebase.md): Field: result.
+- [JsonSuccess](/api/models/jsonsuccess.md): JsonSuccess
+- [JsonSuccessBase](/api/models/jsonsuccessbase.md): Changes: As of Zulip 7.0 (feature level 167), if any parameters sent in the request are not supported by this endpoint, a successful JSON response will include an ignored_parameters_unsupported array.
+- [IgnoredParametersSuccess](/api/models/ignoredparameterssuccess.md): Changes: The ignored_parameters_unsupported array was added as a possible return value for all REST API endpoint JSON success responses in Zulip 7.0 (feature level 167).
+- [IgnoredParametersBase](/api/models/ignoredparametersbase.md): IgnoredParametersBase
+- [ApiKeyResponse](/api/models/apikeyresponse.md): ApiKeyResponse
+- [CodedError](/api/models/codederror.md): CodedError
+- [CodedErrorBase](/api/models/codederrorbase.md): CodedErrorBase
+- [BadEventQueueIdError](/api/models/badeventqueueiderror.md): BadEventQueueIdError
+- [InvalidMessageError](/api/models/invalidmessageerror.md): InvalidMessageError
+- [InvalidChannelError](/api/models/invalidchannelerror.md): InvalidChannelError
+- [NonExistingChannelNameError](/api/models/nonexistingchannelnameerror.md): NonExistingChannelNameError
+- [NonExistingChannelIdError](/api/models/nonexistingchanneliderror.md): NonExistingChannelIdError
+- [InvalidApiKeyError](/api/models/invalidapikeyerror.md): InvalidApiKeyError
+- [InvitationFailedError](/api/models/invitationfailederror.md): InvitationFailedError
+- [MissingArgumentError](/api/models/missingargumenterror.md): MissingArgumentError
+- [IncompatibleParametersError](/api/models/incompatibleparameterserror.md): IncompatibleParametersError
+- [UserNotAuthorizedError](/api/models/usernotauthorizederror.md): UserNotAuthorizedError
+- [UserDeactivatedError](/api/models/userdeactivatederror.md): UserDeactivatedError
+- [RateLimitedError](/api/models/ratelimitederror.md): RateLimitedError
+- [RealmDeactivatedError](/api/models/realmdeactivatederror.md): RealmDeactivatedError
+- [InvalidPushDeviceTokenError](/api/models/invalidpushdevicetokenerror.md): InvalidPushDeviceTokenError
+- [InvalidRemotePushDeviceTokenError](/api/models/invalidremotepushdevicetokenerror.md): InvalidRemotePushDeviceTokenError
+- [NoActivePushDeviceError](/api/models/noactivepushdeviceerror.md): NoActivePushDeviceError
+- [FailedToConnectBouncerError](/api/models/failedtoconnectbouncererror.md): FailedToConnectBouncerError
+- [InternalBouncerServerError](/api/models/internalbouncerservererror.md): InternalBouncerServerError
+- [PushNotificationAdminActionRequiredError](/api/models/pushnotificationadminactionrequirederror.md): PushNotificationAdminActionRequiredError
+- [Event_types](/api/models/event-types.md): If you do not specify this parameter, you will receive all events, and have to filter out the events not relevant to your client in your client code. For most applications, one is only interested in messages, so one specifies: "event_types": ["message"]
+- [Narrow](/api/models/narrow.md): A JSON-encoded array of arrays of length 2 indicating the narrow filter(s) for which you'd like to receive events for.
+- [AllPublicChannels](/api/models/allpublicchannels.md): Whether you would like to request message events from all public channels. Useful for workflow bots that you'd like to see all new messages sent to public channels. (You can also subscribe the user to private channels).
+- [RequiredContent](/api/models/requiredcontent.md): The content of the message.
+- [OptionalContent](/api/models/optionalcontent.md): The updated content of the target message.
+- [HistoryPublicToSubscribers](/api/models/historypublictosubscribers.md): Whether the channel's message history should be available to newly subscribed members, or users can only access messages they actually received while subscribed to the channel.
+- [Principals](/api/models/principals.md): A list of user IDs (preferred) or Zulip API email addresses of the users to be subscribed to or unsubscribed from the channels specified in the subscriptions parameter.
+- [ReactionType](/api/models/reactiontype.md): A string indicating the type of emoji. Each emoji reaction_type has an independent namespace for values of emoji_code.
+- [EmojiCode](/api/models/emojicode.md): A unique identifier, defining the specific emoji codepoint requested, within the namespace of the reaction_type.
+- [MessageRetentionDays](/api/models/messageretentiondays.md): Changes: Prior to Zulip 5.0 (feature level 91), retaining messages forever was encoded using "forever" instead of "unlimited".
+- [DefaultPushNotifications](/api/models/defaultpushnotifications.md): Whether mobile push notifications will be enabled by default when a user first subscribes to this channel, potentially overriding the user's default mobile notification setting for channel messages.
+- [TopicsPolicy](/api/models/topicspolicy.md): Whether named topics and the empty topic (i.e., "general chat" topic) are enabled in this channel.
+- [SendNewSubscriptionMessages](/api/models/sendnewsubscriptionmessages.md): Whether any other users newly subscribed via this request should be sent a direct message, from Notification Bot, notifying them about their new subscription.
+- [ChannelCanAddSubscribersGroup](/api/models/channelcanaddsubscribersgroup.md): ChannelCanAddSubscribersGroup
+- [CanRemoveSubscribersGroup](/api/models/canremovesubscribersgroup.md): CanRemoveSubscribersGroup
+- [CanAdministerChannelGroup](/api/models/canadministerchannelgroup.md): CanAdministerChannelGroup
+- [CanDeleteAnyMessageGroup](/api/models/candeleteanymessagegroup.md): CanDeleteAnyMessageGroup
+- [CanDeleteOwnMessageGroup](/api/models/candeleteownmessagegroup.md): CanDeleteOwnMessageGroup
+- [CanMoveMessagesOutOfChannelGroup](/api/models/canmovemessagesoutofchannelgroup.md): CanMoveMessagesOutOfChannelGroup
+- [CanMoveMessagesWithinChannelGroup](/api/models/canmovemessageswithinchannelgroup.md): CanMoveMessagesWithinChannelGroup
+- [CanSendMessageGroup](/api/models/cansendmessagegroup.md): CanSendMessageGroup
+- [CanSubscribeGroup](/api/models/cansubscribegroup.md): CanSubscribeGroup
+- [CanResolveTopicsGroup](/api/models/canresolvetopicsgroup.md): CanResolveTopicsGroup
+- [CanCreateTopicGroup](/api/models/cancreatetopicgroup.md): CanCreateTopicGroup
+- [LinkifierPattern](/api/models/linkifierpattern.md): The Python regular expression that should trigger the linkifier.
+- [LinkifierURLTemplate](/api/models/linkifierurltemplate.md): The RFC 6570 compliant URL template used for the link. If you used named groups in pattern, you can insert their content here with {name_of_group}.
+- [FolderId](/api/models/folderid.md): The ID of the folder to which the channel belongs.
+- [SubscriptionProperty](/api/models/subscriptionproperty.md): One of the channel properties described below: - "color": The hex value of the user's display color for the channel. - "is_muted": Whether the channel is muted. Changes: As of Zulip 6.0 (feature level 139), updating either "is_muted" or "in_home_view" generates two subscription update events, one for each property,…
+- [SubscriptionPropertyValue](/api/models/subscriptionpropertyvalue.md): The new value of the property being modified.
