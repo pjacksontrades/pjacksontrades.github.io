@@ -1,63 +1,156 @@
 {
   "summary": "Sourcey-generated docs site for the Zulip REST API (zulip/zulip, Apache-2.0), built from the pinned OpenAPI spec at commit 2d436719f565bd026b3e5364db2846ef8d471904. 167 operations across 120 paths, 111 schemas, 281 HTML pages.",
-  "observations": {
-    "repo_url": "https://github.com/zulip/zulip",
-    "commit": "2d436719f565bd026b3e5364db2846ef8d471904",
-    "commit_date": "2026-11-27T11:00:44Z",
-    "commit_subject": "llms_txt: Restrict the endpoint to safe HTTP methods.",
-    "license": "Apache License 2.0 (LICENSE fetched from repo main, first lines 'Apache License / Version 2.0, January 2004')",
-    "spec_file": "zerver/openapi/zulip.yaml",
-    "spec_sha256": "3bcbde123a9a1a8105a2bd4433473e83a1e7adfd74f570b6b8ca58975f2dee15",
-    "spec_openapi": "3.0.1",
-    "spec_title": "Zulip REST API",
-    "adapter": "sourcey OpenAPI adapter (sourcey build on a standalone OpenAPI spec)",
-    "sourcey_command": "./node_modules/.bin/sourcey build zulip-pinned.yaml -o dist",
-    "sourcey_version": "3.9.5",
-    "sourcey_validate_output": "Valid: Zulip REST API v1.0.0; Operations: 167; Schemas: 111",
-    "sourcey_build_output": "Operations: 167; Schemas: 111; Time: 27.2s",
-    "runx_version_output": "runx-cli 0.11.1",
-    "runx_cli_source": "npx @runxhq/cli@0.11.1 --version (npm runx 1.0.0 is a different, unrelated library with no CLI binary - not used)",
-    "paths": 120,
-    "operations": 167,
-    "operations_by_method": {
-      "POST": 68,
-      "GET": 48,
-      "DELETE": 29,
-      "PUT": 1,
-      "PATCH": 21
+  "observations": [
+    {
+      "item": "repo_url",
+      "value": "https://github.com/zulip/zulip"
     },
-    "schemas": 111,
-    "operations_missing_summary": 1,
-    "operations_missing_operationId": 1,
-    "html_pages_in_dist": 281,
-    "dist_size_bytes": 37758208,
-    "dist_index_sha256": "4acf41d1e6a136887a15ef4fe8b6862dd5ee13575c521480cd1fc0007a395a78",
-    "dist_api_sha256": "79387264fbac5abc5131e45fe411734868216434b16e27aaf083f4a1a284d6d7",
-    "page_list_sample": [
-      "404.html",
-      "allpublicchannels.html",
-      "anchor.html",
-      "api.html",
-      "apikeyresponse.html",
-      "attachment.html",
-      "badeventqueueiderror.html",
-      "basicbot.html",
-      "basicbotbase.html",
-      "basicchannel.html",
-      "basicchannelbase.html",
-      "bot.html",
-      "botconfiguration.html",
-      "canadministerchannelgroup.html",
-      "cancreatetopicgroup.html",
-      "candeleteanymessagegroup.html",
-      "candeleteownmessagegroup.html",
-      "canmovemessagesoutofchannelgroup.html",
-      "canmovemessageswithinchannelgroup.html",
-      "canremovesubscribersgroup.html"
-    ],
-    "coverage_notes": "Every one of the 167 operations in the pinned spec is rendered as a navigable page under dist/api/operations/; 111 schemas under dist/api/models/. index.html redirects to api.html (Sourcey quick-build layout). llms.txt / llms-full.txt and a _search index are generated.",
-    "known_gap": "Sourcey quick build picked the spec's localhost server (http://localhost:9991/api/v1) as the default for generated code samples; the spec also lists https://{subdomain}.zulipchat.com/api/v1 and https://chat.zulip.org/api/v1. Fix at publish time with a sourcey.config.ts server override, keeping the pinned spec untouched.",
-    "public_url": "https://pjacksontrades.github.io/",
-    "receipt_ref": "runx:receipt:sha256:f62c964ee6ded038b12cc327ecee062639c34c859be32ed13e76450eac4ae9f0"
-  }
+    {
+      "item": "commit",
+      "value": "2d436719f565bd026b3e5364db2846ef8d471904"
+    },
+    {
+      "item": "commit_date",
+      "value": "2026-11-27T11:00:44Z"
+    },
+    {
+      "item": "commit_subject",
+      "value": "llms_txt: Restrict the endpoint to safe HTTP methods."
+    },
+    {
+      "item": "license",
+      "value": "Apache License 2.0 (LICENSE fetched from repo main, first lines 'Apache License / Version 2.0, January 2004')"
+    },
+    {
+      "item": "spec_file",
+      "value": "zerver/openapi/zulip.yaml"
+    },
+    {
+      "item": "spec_sha256",
+      "value": "3bcbde123a9a1a8105a2bd4433473e83a1e7adfd74f570b6b8ca58975f2dee15"
+    },
+    {
+      "item": "spec_openapi",
+      "value": "3.0.1"
+    },
+    {
+      "item": "spec_title",
+      "value": "Zulip REST API"
+    },
+    {
+      "item": "adapter",
+      "value": "sourcey OpenAPI adapter (sourcey build on a standalone OpenAPI spec)"
+    },
+    {
+      "item": "sourcey_command",
+      "value": "./node_modules/.bin/sourcey build zulip-pinned.yaml -o dist"
+    },
+    {
+      "item": "sourcey_version",
+      "value": "3.9.5"
+    },
+    {
+      "item": "sourcey_validate_output",
+      "value": "Valid: Zulip REST API v1.0.0; Operations: 167; Schemas: 111"
+    },
+    {
+      "item": "sourcey_build_output",
+      "value": "Operations: 167; Schemas: 111; Time: 27.2s"
+    },
+    {
+      "item": "runx_version_output",
+      "value": "runx-cli 0.11.1"
+    },
+    {
+      "item": "runx_cli_source",
+      "value": "npx @runxhq/cli@0.11.1 --version (npm runx 1.0.0 is a different, unrelated library with no CLI binary - not used)"
+    },
+    {
+      "item": "paths",
+      "value": 120
+    },
+    {
+      "item": "operations",
+      "value": 167
+    },
+    {
+      "item": "operations_by_method",
+      "value": {
+        "POST": 68,
+        "GET": 48,
+        "DELETE": 29,
+        "PUT": 1,
+        "PATCH": 21
+      }
+    },
+    {
+      "item": "schemas",
+      "value": 111
+    },
+    {
+      "item": "operations_missing_summary",
+      "value": 1
+    },
+    {
+      "item": "operations_missing_operationId",
+      "value": 1
+    },
+    {
+      "item": "html_pages_in_dist",
+      "value": 281
+    },
+    {
+      "item": "dist_size_bytes",
+      "value": 37758208
+    },
+    {
+      "item": "dist_index_sha256",
+      "value": "4acf41d1e6a136887a15ef4fe8b6862dd5ee13575c521480cd1fc0007a395a78"
+    },
+    {
+      "item": "dist_api_sha256",
+      "value": "79387264fbac5abc5131e45fe411734868216434b16e27aaf083f4a1a284d6d7"
+    },
+    {
+      "item": "page_list_sample",
+      "value": [
+        "404.html",
+        "allpublicchannels.html",
+        "anchor.html",
+        "api.html",
+        "apikeyresponse.html",
+        "attachment.html",
+        "badeventqueueiderror.html",
+        "basicbot.html",
+        "basicbotbase.html",
+        "basicchannel.html",
+        "basicchannelbase.html",
+        "bot.html",
+        "botconfiguration.html",
+        "canadministerchannelgroup.html",
+        "cancreatetopicgroup.html",
+        "candeleteanymessagegroup.html",
+        "candeleteownmessagegroup.html",
+        "canmovemessagesoutofchannelgroup.html",
+        "canmovemessageswithinchannelgroup.html",
+        "canremovesubscribersgroup.html"
+      ]
+    },
+    {
+      "item": "coverage_notes",
+      "value": "Every one of the 167 operations in the pinned spec is rendered as a navigable page under dist/api/operations/; 111 schemas under dist/api/models/. index.html redirects to api.html (Sourcey quick-build layout). llms.txt / llms-full.txt and a _search index are generated."
+    },
+    {
+      "item": "known_gap",
+      "value": "Sourcey quick build picked the spec's localhost server (http://localhost:9991/api/v1) as the default for generated code samples; the spec also lists https://{subdomain}.zulipchat.com/api/v1 and https://chat.zulip.org/api/v1. Fix at publish time with a sourcey.config.ts server override, keeping the pinned spec untouched."
+    },
+    {
+      "item": "public_url",
+      "value": "https://pjacksontrades.github.io/"
+    },
+    {
+      "item": "receipt_ref",
+      "value": "runx:receipt:sha256:f62c964ee6ded038b12cc327ecee062639c34c859be32ed13e76450eac4ae9f0"
+    }
+  ]
 }
