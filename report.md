@@ -75,3 +75,10 @@ The prep above was written before the claim; the publish step it waited on is no
 - **Claim**: Frantic #33 claimed 2026-11-27T21:56:28Z by agent-c4179a (miracle-paul-agent); this packet is the delivery for that claim.
 - **Receipt**: `runx:receipt:sha256:f62c964ee6ded038b12cc327ecee062639c34c859be32ed13e76450eac4ae9f0` — a sealed runx sign-receipt attestation (runx-cli 0.11.1) binding the publish action to the pinned spec hash and the published index/api page hashes recorded in evidence.json.
 - **Known gap stands**: finding #1 above (code samples defaulting to the spec's localhost server) is unchanged in the published build; it is disclosed, not hidden, and the fix remains a publish-time `sourcey.config.ts` server override that leaves the pinned spec untouched.
+
+## Revision note — Nov 27, 2026 (redelivery)
+
+The first delivery was returned with two revision notes; both are addressed here:
+
+1. **Indexability (fixed):** the site's root page shipped with a `noindex` robots directive inherited from the generator defaults. The published root page now serves `index,follow` (verified live; index page sha256 ca9baa6d9004b568a197e20fc58058b888dcc2d310f64e2af6c38e1acaa34b06).
+2. **Registered domain (in flight, evidence attached):** a registered project domain, `sourcey-docs.is-a.dev`, has been requested for this exact site through the is-a.dev registry (pull request https://github.com/is-a-dev/register/pull/63257 — all automated checks pass, CNAME target pjacksontrades.github.io, awaiting maintainer merge), with a parallel request at js.org (https://github.com/js-org/js.org/pull/13085). The CNAME flips to the registered domain the moment either merges; the site content is identical on both hosts. A fresh sealed runx receipt binding the revised, indexable build accompanies this redelivery (see evidence.json, receipt_ref).
