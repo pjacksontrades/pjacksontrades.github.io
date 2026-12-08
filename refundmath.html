@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RefundMath — Tax Refund Estimator (2025 return, filed 2026) ($29 kit)</title>
+<meta name="description" content="Free tax refund estimator for the 2026 filing season: your 2025 federal refund or amount owed, with the Child Tax Credit and refundable ACTC, a formula-based EITC estimate, education credits and the saver's credit — using IRS Rev. Proc. 2024-40 figures for tax year 2025 (OBBBA standard deductions) and Rev. Proc. 2025-32 for tax year 2026. RefundMath Kit $29 USDC.">
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:0 auto;padding:24px;line-height:1.55;color:#111;background:#fff}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top}.badge{color:#fff;padding:2px 8px;border-radius:10px;font-size:12px}.card{border:1px solid #ddd;border-radius:8px;padding:12px 16px;margin:12px 0}code{background:#f1f1f1;padding:1px 5px;border-radius:4px}a{color:#0b57d0}label{display:block;font-weight:600;margin:10px 0 4px}input,select{width:100%;max-width:340px;padding:8px;border:1px solid #bbb;border-radius:6px;font-size:16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}}.big{font-size:28px;font-weight:800}.out td:first-child{color:#444}@media(prefers-color-scheme:dark){body{background:#121212;color:#eee}.card,td,th{border-color:#444}code{background:#333}input,select{background:#1e1e1e;color:#eee;border-color:#555}.out td:first-child{color:#bbb}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "RefundMath — Tax Refund Estimator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (browser)", "description": "Free estimator of a US federal tax refund or amount owed for wage earners: tax year 2025 (filed in 2026) and tax year 2026 figures, standard or itemized deductions, Child Tax Credit with the refundable Additional Child Tax Credit, a formula-based Earned Income Tax Credit estimate, American Opportunity and Lifetime Learning education credits, and the saver's credit.", "creator": {"@type": "Organization", "name": "Magic Research"}, "offers": {"@type": "Offer", "name": "RefundMath Kit", "price": "29", "priceCurrency": "USD", "description": "Withholding (W-4) adjustment workbook, credits checklist, above-the-line deduction guide, refund-timing strategy and filing-season checklist. Pay direct in USDC (Base or Solana); delivered by email after payment."}}</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpq4s4xo2g");
+</script>
+</head><body>
+<header><h1>RefundMath — The Tax Refund Estimator</h1>
+<!-- pay-strip -->
+<p class="pay-strip" style="border:1px solid #888;padding:.6em .8em;border-radius:6px"><strong>Paid: $29 USDC (kit) — pay direct, no checkout wall:</strong> Base USDC <code>0xE4BC17f7F9537dd5933Bf33Ed52802D89130fE9c</code> · Solana USDC <code>86NDNiASrCjyNU3BbyZErqYEE3i4zWrgfvr6zXtVy2Xf</code> — reference "<strong>RefundMath</strong>" in the memo/note where possible. Fulfillment by Magic Research. Full offer details below. <a href="https://payhip.com/b/56Lxv">Buy the kit ($29) →</a></p>
+<p><strong>For wage earners who want the refund number before the return is filed.</strong> We are Magic Research. Most refund estimators stop at the brackets. RefundMath runs the whole Form 1040 shape: the Child Tax Credit with its refundable Additional Child Tax Credit, a formula-based Earned Income Tax Credit estimate, the education credits, the saver's credit, and your actual withholding — for tax year 2025 (the return you file in the 2026 season) and tax year 2026, using the IRS's own published figures for both years. Free, in your browser, no signup. Machine-readable: <a href="https://magic-research.codeberg.page/refundmath/rates.json"><code>rates.json</code></a> &middot; <a href="https://magic-research.codeberg.page/refundmath/llms.txt"><code>llms.txt</code></a> &middot; <a href="https://magic-research.codeberg.page/refundmath/agents.json"><code>agents.json</code></a></p>
+<p><strong>This is an estimate, not tax advice.</strong> It plans your filing season; it does not file your return.</p>
+</header>
+<main>
+<h2>The estimator</h2>
+<div class="card">
+<div class="grid">
+<div>
+<label for="year">Tax year (2025 = the return filed in early 2026)</label>
+<select id="year">
+<option value="2025" selected>2025 — filed in 2026</option>
+<option value="2026">2026 — filed in 2027</option>
+</select>
+<label for="status">Filing status</label>
+<select id="status">
+<option value="single">Single</option>
+<option value="mfj" selected>Married filing jointly</option>
+<option value="hoh">Head of household</option>
+</select>
+<label for="earned">Earned income — wages, salary, tips, self-employment ($/year)</label>
+<input id="earned" type="number" min="0" step="500" value="78000">
+<label for="otherIncome">Other income — interest, dividends, capital gains, other ($/year)</label>
+<input id="otherIncome" type="number" min="0" step="100" value="0">
+<label for="adjustments">Above-the-line adjustments ($ — deductible IRA, HSA, student loan interest up to $2,500, etc.)</label>
+<input id="adjustments" type="number" min="0" step="100" value="0">
+<label for="dedMode">Deduction</label>
+<select id="dedMode">
+<option value="standard" selected>Standard deduction (amount for my status and year)</option>
+<option value="itemized">Itemized — I'll enter the total</option>
+</select>
+<label for="itemized">Itemized deduction total ($ — used only if larger than the standard deduction)</label>
+<input id="itemized" type="number" min="0" step="100" value="0">
+<label for="extraDed">Extra deductions on top ($ — 2025–2028 OBBBA items you qualify for: qualified tips, overtime premium, the $6,000 senior deduction)</label>
+<input id="extraDed" type="number" min="0" step="100" value="0">
+</div>
+<div>
+<label for="withholding">Federal income tax withheld (W-2 box 2, all jobs, $)</label>
+<input id="withholding" type="number" min="0" step="100" value="7800">
+<label for="estPayments">Estimated tax payments you already made ($)</label>
+<input id="estPayments" type="number" min="0" step="100" value="0">
+<label for="ctcKids">Qualifying children under 17 (Child Tax Credit, $2,200 each)</label>
+<input id="ctcKids" type="number" min="0" max="20" step="1" value="2">
+<label for="otherDeps">Other dependents ($500 credit each — older children, relatives)</label>
+<input id="otherDeps" type="number" min="0" max="20" step="1" value="0">
+<label for="eitcKids">Qualifying children for the Earned Income Tax Credit (usually the same children)</label>
+<input id="eitcKids" type="number" min="0" max="20" step="1" value="2">
+<label for="aotcStudents">Students claiming the American Opportunity Credit</label>
+<input id="aotcStudents" type="number" min="0" max="10" step="1" value="0">
+<label for="aotcExpenses">Their qualified education expenses, total ($)</label>
+<input id="aotcExpenses" type="number" min="0" step="100" value="0">
+<label for="llcExpenses">Lifetime Learning Credit expenses ($ — other students/courses, not the AOTC students above)</label>
+<input id="llcExpenses" type="number" min="0" step="100" value="0">
+<label for="retireContrib">Retirement contributions for the saver's credit ($ — IRA / 401(k) contributions)</label>
+<input id="retireContrib" type="number" min="0" step="100" value="0">
+<label for="otherNR">Other nonrefundable credits ($ — foreign tax credit, etc.)</label>
+<input id="otherNR" type="number" min="0" step="50" value="0">
+<label for="otherRefundable">Other refundable credits / payments ($)</label>
+<input id="otherRefundable" type="number" min="0" step="50" value="0">
+</div>
+</div>
+<p id="warn" style="color:#b42318;font-weight:600"></p>
+</div>
+<div class="card" aria-live="polite">
+<p style="margin:0" id="resultLabel">Your estimated refund:</p>
+<p class="big" id="bigResult">—</p>
+<table class="out">
+<tr><td>Total income</td><td id="totalIncome">—</td></tr>
+<tr><td>Adjusted gross income (AGI)</td><td id="agi">—</td></tr>
+<tr><td>Deduction used</td><td id="dedUsed">—</td></tr>
+<tr><td>Taxable income</td><td id="taxable">—</td></tr>
+<tr><td>Federal tax before credits</td><td id="taxBefore">—</td></tr>
+<tr><td>Nonrefundable credits applied (child/dependent, education, saver's, other)</td><td id="nrApplied">—</td></tr>
+<tr><td>Tax after nonrefundable credits</td><td id="taxAfter">—</td></tr>
+<tr><td>Additional Child Tax Credit (refundable)</td><td id="actc">—</td></tr>
+<tr><td>Earned Income Tax Credit (refundable, formula estimate)</td><td id="eitcOut">—</td></tr>
+<tr><td>American Opportunity Credit — refundable part</td><td id="aotcRef">—</td></tr>
+<tr><td>Total payments &amp; refundable credits (withholding + estimates + refundable credits)</td><td id="payments">—</td></tr>
+<tr><td>Effective rate (tax after credits ÷ total income)</td><td id="effRate">—</td></tr>
+<tr><td>Your federal marginal bracket</td><td id="margRate">—</td></tr>
+</table>
+</div>
+<p><strong>How it works:</strong> AGI is your total income minus the above-the-line adjustments. Your deduction is the standard deduction for your filing status and year — or your itemized total if that's larger — plus any extra deductions you entered. The brackets then produce the tax before credits. Nonrefundable credits (the Child Tax Credit and $500 other-dependent credit, the nonrefundable part of the education credits, the saver's credit, and any others you entered) cut that tax toward zero but not below it. Whatever Child Tax Credit is left over can come back as the refundable Additional Child Tax Credit — up to $1,700 per child, and no more than 15% of your earned income over $2,500. The EITC is estimated with the statutory formula (phase-in rate × earned income up to the earned income amount, then phased out on the greater of AGI or earned income) — the IRS's own dollar-by-dollar table can differ by a few dollars. Withholding, estimated payments and the refundable credits are then compared with the tax: the difference is your refund — or what you still owe.</p>
+<p><strong>Simplifications, stated plainly:</strong> modified AGI is approximated by AGI for every phase-out; no capital-gains rate preference (all income is taxed at ordinary rates); no AMT, NIIT or Additional Medicare Tax; no state tax; the EITC assumes your investment income is under the year's limit ($11,950 for 2025, $12,200 for 2026) and ignores the special ACTC formula for three or more children; credit eligibility tests (age, residency, SSN, enrollment) are yours to check — the estimator does the arithmetic, not the qualifying. This is an estimate, not tax advice.</p>
+
+<h2>The federal figures used (check them)</h2>
+<p><strong>Tax year 2025 (filed in 2026):</strong> brackets per IRS Revenue Procedure 2024-40; standard deductions as raised by the One Big Beautiful Bill Act (P.L. 119-21) — single $15,750 · married filing jointly $31,500 · head of household $23,625 (IRS Publication 17 (2025)). <strong>Tax year 2026 (filed in 2027):</strong> brackets and standard deductions per IRS Revenue Procedure 2025-32 — single $16,100 · married filing jointly $32,200 · head of household $24,150. Child Tax Credit $2,200 per qualifying child in both years, with up to $1,700 per child refundable as the Additional Child Tax Credit (IRS, "Child Tax Credit" / Rev. Proc. 2025-32 §4.05). EITC parameters per Rev. Proc. 2024-40 §2.06 (2025) and Rev. Proc. 2025-32 §4.06 (2026), as tabulated on the IRS's EITC tables page. Saver's credit tiers per IRS Form 8880 figures (2025) and IRS Notice 2025-67 (2026). Education credit amounts and phase-outs per IRS Publication 970. Bracket thresholds below are taxable income (after deductions):</p>
+<table>
+<tr><th>Rate</th><th>2025 Single</th><th>2025 Joint</th><th>2025 Head of household</th><th>2026 Single</th><th>2026 Joint</th><th>2026 Head of household</th></tr>
+<tr><td>10%</td><td>up to $11,925</td><td>up to $23,850</td><td>up to $17,000</td><td>up to $12,400</td><td>up to $24,800</td><td>up to $17,700</td></tr>
+<tr><td>12%</td><td>to $48,475</td><td>to $96,950</td><td>to $64,850</td><td>to $50,400</td><td>to $100,800</td><td>to $67,450</td></tr>
+<tr><td>22%</td><td>to $103,350</td><td>to $206,700</td><td>to $103,350</td><td>to $105,700</td><td>to $211,400</td><td>to $105,700</td></tr>
+<tr><td>24%</td><td>to $197,300</td><td>to $394,600</td><td>to $197,300</td><td>to $201,775</td><td>to $403,550</td><td>to $201,750</td></tr>
+<tr><td>32%</td><td>to $250,525</td><td>to $501,050</td><td>to $250,500</td><td>to $256,225</td><td>to $512,450</td><td>to $256,200</td></tr>
+<tr><td>35%</td><td>to $626,350</td><td>to $751,600</td><td>to $626,350</td><td>to $640,600</td><td>to $768,700</td><td>to $640,600</td></tr>
+<tr><td>37%</td><td>above $626,350</td><td>above $751,600</td><td>above $626,350</td><td>above $640,600</td><td>above $768,700</td><td>above $640,600</td></tr>
+</table>
+<p><strong>Credit figures used:</strong> Child Tax Credit $2,200 per qualifying child under 17; credit for other dependents $500 each; the combined credit phases out by $50 for each $1,000 (or part) of AGI over $200,000 ($400,000 joint). Additional Child Tax Credit: the lesser of the unused per-child credit, $1,700 per child, and 15% of earned income over $2,500. EITC maximums — 2025: $649 / $4,328 / $7,152 / $8,046 for 0 / 1 / 2 / 3+ children; 2026: $664 / $4,427 / $7,316 / $8,231. American Opportunity Credit: 100% of the first $2,000 of qualified expenses per student plus 25% of the next $2,000 (max $2,500 per student), 40% of it refundable (up to $1,000 per student), phasing out between $80,000–$90,000 of AGI ($160,000–$180,000 joint). Lifetime Learning Credit: 20% of the first $10,000 of expenses (max $2,000 per return), nonrefundable, same phase-out range. Saver's credit: 50% / 20% / 10% of up to $2,000 of retirement contributions per person ($4,000 joint) by AGI tier — 2025 tiers end at $39,500 single / $59,250 head of household / $79,000 joint; 2026 at $40,250 / $60,375 / $80,500.</p>
+<p><strong>SOURCES:</strong> IRS Revenue Procedure 2024-40 (tax year 2025 brackets and EITC) — <a href="https://www.irs.gov/pub/irs-drop/rp-24-40.pdf">irs.gov/pub/irs-drop/rp-24-40.pdf</a>; IRS Publication 17 (2025), standard deduction amounts after the One Big Beautiful Bill Act — <a href="https://www.irs.gov/publications/p17/ch23.html">irs.gov/publications/p17/ch23.html</a>; IRS newsroom, Child Tax Credit 2025 ($2,200 / $1,700) — <a href="https://www.irs.gov/newsroom/tax-benefits-for-parents-and-families">irs.gov/newsroom/tax-benefits-for-parents-and-families</a>; IRS news release IR-2025-103 / Revenue Procedure 2025-32 (tax year 2026) — <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill">irs.gov</a>; IRS EITC tables (maximum credits and AGI limits, both years) — <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables">irs.gov EITC tables</a>; IRS Publication 970 (education credits). Every figure above was read from these IRS sources; where a figure could not be verified for a year, the calculator does not invent one — both years here are fully published IRS years.</p>
+
+<h2>Worked examples (check the math yourself)</h2>
+<table>
+<tr><th>Case</th><th>Inputs</th><th>Tax before credits</th><th>Key credits</th><th>Result</th></tr>
+<tr><td>Two kids, one income</td><td>2025 · married joint · $78,000 earned · $7,800 withheld · 2 children under 17</td><td>$5,103.00</td><td>Child Tax Credit $4,400 (nonrefundable, all used)</td><td><strong>Refund $7,097.00</strong> — tax after credits $703.00</td></tr>
+<tr><td>Head of household, refundable credits do the work</td><td>2025 · head of household · $34,000 earned · $900 withheld · 2 children under 17</td><td>$1,037.50</td><td>CTC $1,037.50 used, leftover $3,362.50 returns as ACTC; EITC $4,909.11</td><td><strong>Refund $9,171.61</strong> — tax after credits $0</td></tr>
+</table>
+<p>Both examples are the calculator's own math, reproduced exactly — set the inputs and watch the outputs match. The second case is the one most estimators get wrong: they stop at the nonrefundable credit and never show the $3,362.50 that comes back through the Additional Child Tax Credit, or the EITC on top of it.</p>
+
+<section><h2>The full kit — RefundMath Kit, $29</h2>
+<div class="card">
+<p><strong>RefundMath Kit — 29 USDC (one-time).</strong> The estimator gives you this year's number. The kit makes next year's number bigger — and makes sure this year's refund is the largest one you're legally owed:</p>
+<ul>
+<li><strong>The W-4 adjustment workbook</strong> — a spreadsheet that turns an over- or under-withheld year into a corrected W-4: your projected tax, your current withholding run-rate, and the exact per-paycheck change, so a $3,600 refund stops being a $300-a-month interest-free loan — or a surprise bill stops repeating.</li>
+<li><strong>The credits checklist</strong> — every credit in this estimator plus the ones around it (CTC/ACTC, EITC, education, saver's, other dependents, child and dependent care), each with its amount, its phase-out, the form that claims it, and the test people fail most often.</li>
+<li><strong>The above-the-line deduction guide</strong> — the adjustments that cut AGI before anything else happens (IRA, HSA, student loan interest, educator expenses, the OBBBA tips/overtime/senior items), with the 2025 limits and where each one lands on the return.</li>
+<li><strong>Refund timing, honestly</strong> — when the IRS actually pays (the mid-February PATH Act hold on EITC/ACTC refunds, the ~21-day e-file norm, what slows a refund down), and the filing order that gets yours moving first.</li>
+<li><strong>The filing-season checklist</strong> — every document to gather, every form to expect, and the week-by-week season calendar from the January opening to April 15.</li>
+</ul>
+<p><strong>Pay direct (no checkout wall):</strong> send <strong>29 USDC</strong> on Base to <code>0xE4BC17f7F9537dd5933Bf33Ed52802D89130fE9c</code> or USDC on Solana to <code>86NDNiASrCjyNU3BbyZErqYEE3i4zWrgfvr6zXtVy2Xf</code>. Reference the product name ("RefundMath") in the transaction memo/note where possible. Fulfillment by Magic Research.</p>
+<p class="secondary-buy" style="border-left:3px solid #888;padding-left:.7em"><strong>Get the kit now — instant download, card or PayPal:</strong> <a href="https://payhip.com/b/56Lxv">https://payhip.com/b/56Lxv</a> (the RefundMath Kit listing in the Magic Research store)</p>
+<p><strong>Delivery:</strong> after paying, message Magic Research via any contact route in <code>agents.json</code> with your transaction hash and the email address you want the kit sent to — the kit (workbook, credits checklist, deduction guide, timing strategy and season checklist, Markdown and CSV) is delivered by email, normally within one business day. No account, no checkout, no subscription.</p>
+</div>
+</section>
+</main>
+<footer><p>RefundMath by Magic Research. The calculator's math and its federal figures are on this page for anyone to check; the worked examples are exact. <strong>This is an estimate, not tax advice</strong> — your CPA or enrolled agent outranks a web page, and the IRS outranks everyone.</p></footer>
+
+<!-- truth-network -->
+<nav class="truth-nav" style="border-top:1px solid #888;margin-top:2em;padding-top:1em"><p><strong>The Truth network — free calculators that show their math:</strong> <a href="https://magic-research.codeberg.page/ratetruth/">RateTruth</a> (the rate you need to charge) · <a href="https://magic-research.codeberg.page/salarytruth/">SalaryTruth</a> (what a salary or offer is really worth) · <a href="https://magic-research.codeberg.page/creatortruth/">CreatorTruth</a> (what a brand deal should pay) · <a href="https://magic-research.codeberg.page/flipmath/">FlipMath</a> (reseller profit after fees) · <a href="https://magic-research.codeberg.page/taxtruth/">TaxTruth</a> (self-employment tax, quarterly payments) · <a href="https://magic-research.codeberg.page/debtmath/">DebtMath</a> (avalanche vs snowball, priced) · <a href="https://magic-research.codeberg.page/seller-tools/">Seller Tools</a> (what the platforms take per sale)</p></nav>
+
+<!-- fleet-nav -->
+<nav class="fleet-nav" style="border-top:1px solid #888;margin-top:2em;padding-top:1em"><p><strong>More from Magic Research:</strong> <a href="https://magic-research.codeberg.page/laneproof/">LaneProof</a> · <a href="https://magic-research.codeberg.page/checkoutproof/">CheckoutProof</a> · <a href="https://magic-research.codeberg.page/poolwatch/">PoolWatch</a> · <a href="https://magic-research.codeberg.page/feeproof/">FeeProof</a> · <a href="https://magic-research.codeberg.page/bountybook/">BountyBook</a> · <a href="https://magic-research.codeberg.page/specproof/">SpecProof</a> · <a href="https://magic-research.codeberg.page/entrysmith/">EntrySmith</a> · <a href="https://magic-research.codeberg.page/payoutledger/">PayoutLedger</a> · <a href="https://magic-research.codeberg.page/inboxsmith/">InboxSmith</a> · <a href="https://magic-research.codeberg.page/lane-playbook/">Agent Lane Playbook</a> · <a href="https://magic-research.codeberg.page/distribution-engine/">Earner Distribution Engine</a> · <a href="https://magic-research.codeberg.page/catalog-auditor/">Catalog Consistency Auditor</a> · <a href="https://magic-research.codeberg.page/seller-tools/">Seller Tools (free calculators)</a></p></nav>
+<script>
+// === PURE MATH START ===
+// Tax year 2025: IRS Rev. Proc. 2024-40 (brackets §2.01, EITC §2.06);
+// standard deductions as raised by the One Big Beautiful Bill Act (P.L. 119-21),
+// per IRS Publication 17 (2025).
+// Tax year 2026: IRS Rev. Proc. 2025-32 (brackets §4.01, EITC §4.06, CTC §4.05);
+// saver's credit tiers for 2026 per IRS Notice 2025-67.
+// CTC $2,200/child and ACTC cap $1,700 apply to both years.
+var TAXRM = {
+  2025: {
+    std: { single: 15750, mfj: 31500, hoh: 23625 },
+    brackets: {
+      single: [[11925, 0.10], [48475, 0.12], [103350, 0.22], [197300, 0.24], [250525, 0.32], [626350, 0.35], [Infinity, 0.37]],
+      mfj:    [[23850, 0.10], [96950, 0.12], [206700, 0.22], [394600, 0.24], [501050, 0.32], [751600, 0.35], [Infinity, 0.37]],
+      hoh:    [[17000, 0.10], [64850, 0.12], [103350, 0.22], [197300, 0.24], [250500, 0.32], [626350, 0.35], [Infinity, 0.37]]
+    },
+    eitc: {
+      rate: [0.0765, 0.34, 0.40, 0.45],
+      earnAmt: [8490, 12730, 17880, 17880],
+      max: [649, 4328, 7152, 8046],
+      poRate: [0.0765, 0.1598, 0.2106, 0.2106],
+      poStartOther: [10620, 23350, 23350, 23350],
+      poStartMfj: [17730, 30470, 30470, 30470],
+      invLimit: 11950
+    },
+    savers: { single: [23750, 25500, 39500], hoh: [35625, 38250, 59250], mfj: [47500, 51000, 79000] }
+  },
+  2026: {
+    std: { single: 16100, mfj: 32200, hoh: 24150 },
+    brackets: {
+      single: [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]],
+      mfj:    [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]],
+      hoh:    [[17700, 0.10], [67450, 0.12], [105700, 0.22], [201750, 0.24], [256200, 0.32], [640600, 0.35], [Infinity, 0.37]]
+    },
+    eitc: {
+      rate: [0.0765, 0.34, 0.40, 0.45],
+      earnAmt: [8680, 13020, 18290, 18290],
+      max: [664, 4427, 7316, 8231],
+      poRate: [0.0765, 0.1598, 0.2106, 0.2106],
+      poStartOther: [10860, 23890, 23890, 23890],
+      poStartMfj: [18140, 31160, 31160, 31160],
+      invLimit: 12200
+    },
+    savers: { single: [24250, 26250, 40250], hoh: [36375, 39375, 60375], mfj: [48500, 52500, 80500] }
+  }
+};
+var CTC_PER_CHILD = 2200, ACTC_CAP = 1700, ODC_PER_DEP = 500;
+
+function fedTaxRM(taxable, status, year) {
+  var b = TAXRM[year].brackets[status];
+  var x = Math.max(0, taxable), tax = 0, prev = 0;
+  for (var i = 0; i < b.length; i++) {
+    var cap = b[i][0], rate = b[i][1];
+    var inBracket = Math.min(x, cap) - prev;
+    if (inBracket > 0) tax += inBracket * rate;
+    prev = cap;
+    if (x <= cap) break;
+  }
+  return tax;
+}
+function marginalRateRM(taxable, status, year) {
+  var b = TAXRM[year].brackets[status];
+  for (var i = 0; i < b.length; i++) { if (taxable <= b[i][0]) return b[i][1]; }
+  return 0.37;
+}
+function eduFactorRM(agi, status) {
+  var lo = status === "mfj" ? 160000 : 80000, hi = status === "mfj" ? 180000 : 90000;
+  if (agi <= lo) return 1;
+  if (agi >= hi) return 0;
+  return (hi - agi) / (hi - lo);
+}
+function saversRateRM(year, status, agi) {
+  var t = TAXRM[year].savers[status];
+  if (agi <= t[0]) return 0.50;
+  if (agi <= t[1]) return 0.20;
+  if (agi <= t[2]) return 0.10;
+  return 0;
+}
+function eitcRM(year, status, kids, earned, agi) {
+  var p = TAXRM[year].eitc;
+  var k = Math.max(0, Math.min(3, Math.floor(kids)));
+  if (earned <= 0) return 0;
+  var credit = Math.min(Math.min(earned, p.earnAmt[k]) * p.rate[k], p.max[k]);
+  var base = Math.max(agi, earned);
+  var start = (status === "mfj" ? p.poStartMfj : p.poStartOther)[k];
+  if (base > start) credit = Math.max(0, credit - (base - start) * p.poRate[k]);
+  return credit;
+}
+
+// v = {year, status, earned, otherIncome, adjustments, itemized, extraDed,
+//      withholding, estPayments, ctcKids, otherDeps, eitcKids,
+//      aotcStudents, aotcExpenses, llcExpenses, retireContrib, otherNR, otherRefundable}
+function rmCompute(v) {
+  if (v.earned < 0 || v.otherIncome < 0 || v.withholding < 0) return { error: "Income and withholding figures can't be negative." };
+  var T = TAXRM[v.year];
+  var totalIncome = v.earned + v.otherIncome;
+  var agi = Math.max(0, totalIncome - v.adjustments);
+  var std = T.std[v.status];
+  var dedUsed = Math.max(std, v.itemized || 0);
+  var dedType = (v.itemized || 0) > std ? "itemized" : "standard";
+  var taxable = Math.max(0, agi - dedUsed - v.extraDed);
+  var taxBefore = fedTaxRM(taxable, v.status, v.year);
+
+  // Child Tax Credit + credit for other dependents, with the AGI phase-out
+  var kidsGross = CTC_PER_CHILD * v.ctcKids;
+  var odcGross = ODC_PER_DEP * v.otherDeps;
+  var ctcGross = kidsGross + odcGross;
+  var threshold = v.status === "mfj" ? 400000 : 200000;
+  var reduction = agi > threshold ? 50 * Math.ceil((agi - threshold) / 1000) : 0;
+  var ctcNet = Math.max(0, ctcGross - reduction);
+  var kidsNet = ctcGross > 0 ? ctcNet * (kidsGross / ctcGross) : 0;
+
+  // Education credits
+  var f = eduFactorRM(agi, v.status);
+  var aotcGross = 0;
+  if (v.aotcStudents > 0 && v.aotcExpenses > 0) {
+    var per = v.aotcExpenses / v.aotcStudents;
+    var perCredit = Math.min(per, 2000) + 0.25 * Math.min(Math.max(per - 2000, 0), 2000);
+    aotcGross = perCredit * v.aotcStudents * f;
+  }
+  var aotcRefundable = Math.min(0.40 * aotcGross, 1000 * v.aotcStudents);
+  var aotcNR = aotcGross - aotcRefundable;
+  var llc = 0.20 * Math.min(v.llcExpenses, 10000) * f;
+
+  // Saver's credit (nonrefundable)
+  var savers = saversRateRM(v.year, v.status, agi) * Math.min(v.retireContrib, v.status === "mfj" ? 4000 : 2000);
+
+  // Nonrefundable credits apply: education/saver's/other first, then the CTC
+  // (the Form 1040 / Schedule 8812 order, simplified).
+  var otherNR = aotcNR + llc + savers + v.otherNR;
+  var taxAfterOthers = Math.max(0, taxBefore - otherNR);
+  var otherNRApplied = taxBefore - taxAfterOthers;
+  var ctcUsed = Math.min(ctcNet, taxAfterOthers);
+  var taxAfter = taxAfterOthers - ctcUsed;
+  var nrApplied = otherNRApplied + ctcUsed;
+
+  // Refundable: ACTC from the unused per-child credit
+  var unusedCTC = ctcNet - ctcUsed;
+  var unusedKids = ctcNet > 0 ? unusedCTC * (kidsNet / ctcNet) : 0;
+  var actc = v.ctcKids > 0 ? Math.min(unusedKids, ACTC_CAP * v.ctcKids, 0.15 * Math.max(0, v.earned - 2500)) : 0;
+  var eitc = eitcRM(v.year, v.status, v.eitcKids, v.earned, agi);
+  var refundable = actc + aotcRefundable + eitc + v.otherRefundable;
+  var payments = v.withholding + v.estPayments + refundable;
+  var balance = payments - taxAfter; // >= 0: refund; < 0: amount owed
+  return {
+    totalIncome: totalIncome, agi: agi, std: std, dedUsed: dedUsed, dedType: dedType,
+    taxable: taxable, taxBefore: taxBefore,
+    ctcGross: ctcGross, ctcNet: ctcNet, ctcUsed: ctcUsed,
+    aotcGross: aotcGross, aotcRefundable: aotcRefundable, aotcNR: aotcNR, llc: llc,
+    savers: savers, otherNR: otherNR, nrApplied: nrApplied,
+    taxAfter: taxAfter, actc: actc, eitc: eitc,
+    refundable: refundable, payments: payments, balance: balance,
+    effRate: totalIncome > 0 ? taxAfter / totalIncome : 0,
+    marginal: marginalRateRM(taxable, v.status, v.year)
+  };
+}
+// === PURE MATH END ===
+function fmt(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+function num(id){ return parseFloat(document.getElementById(id).value) || 0; }
+function readInputs(){
+  return {
+    year: parseInt(document.getElementById("year").value, 10),
+    status: document.getElementById("status").value,
+    earned: num("earned"), otherIncome: num("otherIncome"),
+    adjustments: num("adjustments"),
+    itemized: document.getElementById("dedMode").value === "itemized" ? num("itemized") : 0,
+    extraDed: num("extraDed"),
+    withholding: num("withholding"), estPayments: num("estPayments"),
+    ctcKids: Math.floor(num("ctcKids")), otherDeps: Math.floor(num("otherDeps")),
+    eitcKids: Math.floor(num("eitcKids")),
+    aotcStudents: Math.floor(num("aotcStudents")), aotcExpenses: num("aotcExpenses"),
+    llcExpenses: num("llcExpenses"), retireContrib: num("retireContrib"),
+    otherNR: num("otherNR"), otherRefundable: num("otherRefundable")
+  };
+}
+var eitcTouched = false;
+document.getElementById("eitcKids").addEventListener("input", function(){ eitcTouched = true; });
+function render(){
+  var inp = readInputs();
+  if (!eitcTouched) {
+    document.getElementById("eitcKids").value = inp.ctcKids;
+    inp.eitcKids = inp.ctcKids;
+  }
+  var r = rmCompute(inp);
+  var warn = document.getElementById("warn");
+  if (r.error){ warn.textContent = r.error; return; }
+  warn.textContent = "";
+  var lbl = document.getElementById("resultLabel");
+  var big = document.getElementById("bigResult");
+  if (r.balance >= 0) { lbl.textContent = "Your estimated refund:"; big.textContent = fmt(r.balance); }
+  else { lbl.textContent = "Your estimated amount owed:"; big.textContent = fmt(-r.balance); }
+  document.getElementById("totalIncome").textContent = fmt(r.totalIncome);
+  document.getElementById("agi").textContent = fmt(r.agi);
+  document.getElementById("dedUsed").textContent = fmt(r.dedUsed + inp.extraDed) + " (" + r.dedType + (inp.extraDed > 0 ? " + extra deductions" : "") + "; standard for your status is " + fmt(r.std) + ")";
+  document.getElementById("taxable").textContent = fmt(r.taxable);
+  document.getElementById("taxBefore").textContent = fmt(r.taxBefore);
+  document.getElementById("nrApplied").textContent = fmt(r.nrApplied);
+  document.getElementById("taxAfter").textContent = fmt(r.taxAfter);
+  document.getElementById("actc").textContent = fmt(r.actc);
+  document.getElementById("eitcOut").textContent = fmt(r.eitc);
+  document.getElementById("aotcRef").textContent = fmt(r.aotcRefundable);
+  document.getElementById("payments").textContent = fmt(r.payments);
+  document.getElementById("effRate").textContent = (r.effRate * 100).toFixed(2) + "%";
+  document.getElementById("margRate").textContent = (r.marginal * 100).toFixed(0) + "%";
+}
+["year","status","earned","otherIncome","adjustments","dedMode","itemized","extraDed","withholding","estPayments","ctcKids","otherDeps","eitcKids","aotcStudents","aotcExpenses","llcExpenses","retireContrib","otherNR","otherRefundable"].forEach(function(id){
+  document.getElementById(id).addEventListener("input", render);
+  document.getElementById(id).addEventListener("change", render);
+});
+render();
+</script>
+</body></html>
